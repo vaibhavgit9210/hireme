@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-06T10:45:44.959840+00:00",
- "count": 38,
+ "fetched_at": "2026-12-07T11:58:29.685262+00:00",
+ "count": 36,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,7 +31,7 @@
    "prize": "$ 120,000",
    "deadline": "Dec 22, 2026",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 7929,
+   "participants": 8283,
    "location": "Online",
    "prize_value": 120000
   },
@@ -42,7 +42,7 @@
    "prize": "$ 64,000",
    "deadline": "Dec 11, 2026",
    "domain": "Machine Learning/AI, Productivity, Web",
-   "participants": 723,
+   "participants": 746,
    "location": "Online",
    "prize_value": 64000
   },
@@ -53,7 +53,7 @@
    "prize": "$ 51,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 730,
+   "participants": 775,
    "location": "Online",
    "prize_value": 51000
   },
@@ -64,7 +64,7 @@
    "prize": "$ 50,000",
    "deadline": "Dec 15, 2026",
    "domain": "IoT, Machine Learning/AI, Open Ended",
-   "participants": 3875,
+   "participants": 4025,
    "location": "Online",
    "prize_value": 50000
   },
@@ -97,7 +97,7 @@
    "prize": "$ 35,000",
    "deadline": "Dec 08, 2026",
    "domain": "Beginner Friendly, Gaming",
-   "participants": 4515,
+   "participants": 4769,
    "location": "Online",
    "prize_value": 35000
   },
@@ -108,7 +108,7 @@
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 1464,
+   "participants": 1961,
    "location": "Online",
    "prize_value": 30000
   },
@@ -119,7 +119,7 @@
    "prize": "$ 25,000",
    "deadline": "Dec 07, 2026",
    "domain": "Design, Machine Learning/AI, Low/No Code",
-   "participants": 3591,
+   "participants": 3784,
    "location": "Online",
    "prize_value": 25000
   },
@@ -130,7 +130,7 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 2276,
+   "participants": 2417,
    "location": "Online",
    "prize_value": 25000
   },
@@ -141,7 +141,7 @@
    "prize": "$ 15,000",
    "deadline": "Dec 31, 2026",
    "domain": "Machine Learning/AI, Open Ended, Web",
-   "participants": 547,
+   "participants": 588,
    "location": "Online",
    "prize_value": 15000
   },
@@ -152,7 +152,7 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 3781,
+   "participants": 4097,
    "location": "Online",
    "prize_value": 10000
   },
@@ -163,7 +163,7 @@
    "prize": "$ 7,800",
    "deadline": "Dec 21, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 1896,
+   "participants": 1956,
    "location": "Online",
    "prize_value": 7800
   },
@@ -174,7 +174,7 @@
    "prize": "₹450,000",
    "deadline": "2027-01-07",
    "domain": "All",
-   "participants": 138,
+   "participants": 269,
    "location": "India",
    "prize_value": 5294
   },
@@ -196,20 +196,9 @@
    "prize": "$ 4,500",
    "deadline": "Dec 25, 2026",
    "domain": "Beginner Friendly, Open Ended, Machine Learning/AI",
-   "participants": 1182,
+   "participants": 1239,
    "location": "Online",
    "prize_value": 4500
-  },
-  {
-   "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
-   "platform": "Devpost",
-   "url": "https://kaya-ai-grand-challenge.devpost.com/",
-   "prize": "$ 3,000",
-   "deadline": "Dec 06, 2026",
-   "domain": "IoT, Machine Learning/AI, Enterprise",
-   "participants": 745,
-   "location": "Mumbai",
-   "prize_value": 3000
   },
   {
    "title": "Learn AR with SPECS",
@@ -218,7 +207,7 @@
    "prize": "$ 2,500",
    "deadline": "Dec 07, 2026",
    "domain": "AR/VR, Design, Machine Learning/AI",
-   "participants": 871,
+   "participants": 907,
    "location": "Online",
    "prize_value": 2500
   },
@@ -227,11 +216,22 @@
    "platform": "Unstop",
    "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "prize": "₹200,000",
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-08",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 1359,
+   "participants": 1425,
    "location": "India",
    "prize_value": 2352
+  },
+  {
+   "title": "Interloop AI Hackathon ",
+   "platform": "Unstop",
+   "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+   "prize": "₹180,000",
+   "deadline": "2026-12-31",
+   "domain": "Engineering Students, Undergraduate",
+   "participants": 208,
+   "location": "India",
+   "prize_value": 2117
   },
   {
    "title": "Clone Hackathon",
@@ -240,7 +240,7 @@
    "prize": "₹180,000",
    "deadline": "2026-12-30",
    "domain": "All",
-   "participants": 1092,
+   "participants": 1177,
    "location": "India",
    "prize_value": 2117
   },
@@ -251,7 +251,7 @@
    "prize": "₹150,000",
    "deadline": "2027-01-03",
    "domain": "All",
-   "participants": 778,
+   "participants": 952,
    "location": "India",
    "prize_value": 1764
   },
@@ -262,18 +262,7 @@
    "prize": "₹100,000",
    "deadline": "2026-12-13",
    "domain": "All",
-   "participants": 206,
-   "location": "India",
-   "prize_value": 1176
-  },
-  {
-   "title": "Interloop AI Hackathon ",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
-   "prize": "₹100,000",
-   "deadline": "2026-12-31",
-   "domain": "Engineering Students, Undergraduate",
-   "participants": 124,
+   "participants": 291,
    "location": "India",
    "prize_value": 1176
   },
@@ -284,7 +273,7 @@
    "prize": "$CAD 1,050",
    "deadline": "Dec 26, 2026",
    "domain": "Beginner Friendly, IoT, Machine Learning/AI",
-   "participants": 1139,
+   "participants": 1192,
    "location": "Online",
    "prize_value": 1050
   },
@@ -295,7 +284,7 @@
    "prize": "€ 1,000",
    "deadline": "Dec 18, 2026",
    "domain": "Low/No Code, Machine Learning/AI, Productivity",
-   "participants": 734,
+   "participants": 759,
    "location": "Online",
    "prize_value": 1000
   },
@@ -306,7 +295,7 @@
    "prize": "₹80,000",
    "deadline": "2026-12-26",
    "domain": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate",
-   "participants": 62,
+   "participants": 85,
    "location": "India",
    "prize_value": 941
   },
@@ -317,20 +306,9 @@
    "prize": "₹25,000",
    "deadline": "2026-12-16",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Fresher",
-   "participants": 59,
+   "participants": 72,
    "location": "India",
    "prize_value": 294
-  },
-  {
-   "title": "Gemini AI Hackathon 2026",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
-   "prize": "₹16,000",
-   "deadline": "2026-12-10",
-   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 169,
-   "location": "India",
-   "prize_value": 188
   },
   {
    "title": "AI OpenBuild",
@@ -339,7 +317,7 @@
    "prize": "$ 150",
    "deadline": "Dec 10, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 454,
+   "participants": 497,
    "location": "Online",
    "prize_value": 150
   },
@@ -350,7 +328,7 @@
    "prize": "$ 0",
    "deadline": "Dec 11, 2026",
    "domain": "Databases, Machine Learning/AI, Productivity",
-   "participants": 1421,
+   "participants": 1497,
    "location": "Online",
    "prize_value": 0
   },
@@ -361,7 +339,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1123,
+   "participants": 1133,
    "location": "Online",
    "prize_value": 0
   },
@@ -372,18 +350,7 @@
    "prize": "$ 0",
    "deadline": "Dec 09, 2026",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1009,
-   "location": "Online",
-   "prize_value": 0
-  },
-  {
-   "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-   "platform": "Devpost",
-   "url": "https://ai-for-medicine.devpost.com/",
-   "prize": "$ 0",
-   "deadline": "Dec 06, 2026",
-   "domain": "Beginner Friendly, Health, Machine Learning/AI",
-   "participants": 567,
+   "participants": 1030,
    "location": "Online",
    "prize_value": 0
   },
@@ -394,7 +361,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 502,
+   "participants": 503,
    "location": "Online",
    "prize_value": 0
   },
@@ -405,7 +372,18 @@
    "prize": "$ 0",
    "deadline": "Dec 09, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
-   "participants": 471,
+   "participants": 487,
+   "location": "Online",
+   "prize_value": 0
+  },
+  {
+   "title": "InnovateHER Hackathon: Girls Who Code",
+   "platform": "Devpost",
+   "url": "https://hackathon-girls-who-code.devpost.com/",
+   "prize": "$ 0",
+   "deadline": "Dec 13, 2026",
+   "domain": "Beginner Friendly, Open Ended, Social Good",
+   "participants": 314,
    "location": "Online",
    "prize_value": 0
   },
