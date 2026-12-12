@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-11T18:34:59.497782+00:00",
- "count": 33,
+ "fetched_at": "2026-12-12T17:14:07.958457+00:00",
+ "count": 31,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,20 +31,9 @@
    "prize": "$ 120,000",
    "deadline": "Dec 22, 2026",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 9621,
+   "participants": 9866,
    "location": "Online",
    "prize_value": 120000
-  },
-  {
-   "title": "AWS MSP AI Hackathon",
-   "platform": "Devpost",
-   "url": "https://aws-agentic-msp.devpost.com/",
-   "prize": "$ 64,000",
-   "deadline": "Dec 11, 2026",
-   "domain": "Machine Learning/AI, Productivity, Web",
-   "participants": 831,
-   "location": "Online",
-   "prize_value": 64000
   },
   {
    "title": "Build with AI - PICO Space Program",
@@ -53,7 +42,7 @@
    "prize": "$ 51,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 1000,
+   "participants": 1047,
    "location": "Online",
    "prize_value": 51000
   },
@@ -64,7 +53,7 @@
    "prize": "$ 50,000",
    "deadline": "Dec 15, 2026",
    "domain": "IoT, Machine Learning/AI, Open Ended",
-   "participants": 4646,
+   "participants": 4786,
    "location": "Online",
    "prize_value": 50000
   },
@@ -84,9 +73,9 @@
    "platform": "Devpost",
    "url": "https://ugreenhackathon.devpost.com/",
    "prize": "$ 46,000",
-   "deadline": "Dec 16, 2026",
+   "deadline": "Dec 15, 2026",
    "domain": "Lifehacks, Machine Learning/AI, Productivity",
-   "participants": 2863,
+   "participants": 2885,
    "location": "Online",
    "prize_value": 46000
   },
@@ -108,7 +97,7 @@
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 3305,
+   "participants": 3526,
    "location": "Online",
    "prize_value": 30000
   },
@@ -119,7 +108,7 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 2984,
+   "participants": 3093,
    "location": "Online",
    "prize_value": 25000
   },
@@ -130,7 +119,7 @@
    "prize": "$ 15,000",
    "deadline": "Dec 31, 2026",
    "domain": "Machine Learning/AI, Open Ended, Web",
-   "participants": 762,
+   "participants": 792,
    "location": "Online",
    "prize_value": 15000
   },
@@ -141,7 +130,7 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 5332,
+   "participants": 5514,
    "location": "Online",
    "prize_value": 10000
   },
@@ -152,7 +141,7 @@
    "prize": "$ 7,800",
    "deadline": "Dec 21, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 2193,
+   "participants": 2246,
    "location": "Online",
    "prize_value": 7800
   },
@@ -163,7 +152,7 @@
    "prize": "$ 5,000",
    "deadline": "Dec 31, 2026",
    "domain": "AR/VR, Beginner Friendly, Machine Learning/AI",
-   "participants": 293,
+   "participants": 321,
    "location": "Online",
    "prize_value": 5000
   },
@@ -185,7 +174,7 @@
    "prize": "$ 4,500",
    "deadline": "Dec 25, 2026",
    "domain": "Beginner Friendly, Open Ended, Machine Learning/AI",
-   "participants": 1351,
+   "participants": 1376,
    "location": "Online",
    "prize_value": 4500
   },
@@ -196,7 +185,7 @@
    "prize": "₹135,000",
    "deadline": "2027-01-02",
    "domain": "All",
-   "participants": 53,
+   "participants": 79,
    "location": "India",
    "prize_value": 1588
   },
@@ -207,7 +196,7 @@
    "prize": "$CAD 1,050",
    "deadline": "Dec 26, 2026",
    "domain": "Beginner Friendly, IoT, Machine Learning/AI",
-   "participants": 1373,
+   "participants": 1425,
    "location": "Online",
    "prize_value": 1050
   },
@@ -218,7 +207,7 @@
    "prize": "€ 1,000",
    "deadline": "Dec 18, 2026",
    "domain": "Low/No Code, Machine Learning/AI, Productivity",
-   "participants": 836,
+   "participants": 861,
    "location": "Online",
    "prize_value": 1000
   },
@@ -229,7 +218,7 @@
    "prize": "₹80,000",
    "deadline": "2026-12-22",
    "domain": "All",
-   "participants": 78,
+   "participants": 200,
    "location": "India",
    "prize_value": 941
   },
@@ -240,7 +229,7 @@
    "prize": "₹60,000",
    "deadline": "2026-12-19",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 100,
+   "participants": 186,
    "location": "India",
    "prize_value": 705
   },
@@ -251,20 +240,9 @@
    "prize": "₹50,000",
    "deadline": "2026-12-25",
    "domain": "All",
-   "participants": 210,
+   "participants": 296,
    "location": "India",
    "prize_value": 588
-  },
-  {
-   "title": "Relate by Neo4j Hackathon",
-   "platform": "Devpost",
-   "url": "https://relate.devpost.com/",
-   "prize": "$ 0",
-   "deadline": "Dec 11, 2026",
-   "domain": "Databases, Machine Learning/AI, Productivity",
-   "participants": 1931,
-   "location": "Online",
-   "prize_value": 0
   },
   {
    "title": "Code for Humanity",
@@ -273,7 +251,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1159,
+   "participants": 1172,
    "location": "Online",
    "prize_value": 0
   },
@@ -284,7 +262,7 @@
    "prize": "$ 0",
    "deadline": "Dec 16, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
-   "participants": 566,
+   "participants": 575,
    "location": "Online",
    "prize_value": 0
   },
@@ -295,7 +273,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 522,
+   "participants": 527,
    "location": "Online",
    "prize_value": 0
   },
@@ -306,7 +284,7 @@
    "prize": "$ 0",
    "deadline": "Feb 15, 2027",
    "domain": "Databases, Web, Beginner Friendly",
-   "participants": 381,
+   "participants": 398,
    "location": "Online",
    "prize_value": 0
   },
@@ -317,7 +295,7 @@
    "prize": "$ 0",
    "deadline": "Dec 13, 2026",
    "domain": "Beginner Friendly, Open Ended, Social Good",
-   "participants": 371,
+   "participants": 387,
    "location": "Online",
    "prize_value": 0
   },
@@ -328,7 +306,7 @@
    "prize": "$ 0",
    "deadline": "Dec 12, 2026",
    "domain": "Beginner Friendly, Education, Machine Learning/AI",
-   "participants": 354,
+   "participants": 377,
    "location": "Online",
    "prize_value": 0
   },
@@ -339,7 +317,7 @@
    "prize": "$ 0",
    "deadline": "Dec 24, 2026",
    "domain": "Machine Learning/AI, Beginner Friendly, Low/No Code",
-   "participants": 322,
+   "participants": 336,
    "location": "Online",
    "prize_value": 0
   },
@@ -350,7 +328,7 @@
    "prize": "$ 0",
    "deadline": "Dec 12, 2026",
    "domain": "Enterprise, Fintech, Productivity",
-   "participants": 296,
+   "participants": 303,
    "location": "Online",
    "prize_value": 0
   },
