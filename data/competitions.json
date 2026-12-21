@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-20T08:40:14.226661+00:00",
- "count": 38,
+ "fetched_at": "2026-12-21T09:30:37.478870+00:00",
+ "count": 34,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,7 +31,7 @@
    "prize": "$ 120,000",
    "deadline": "Dec 22, 2026",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 11978,
+   "participants": 12296,
    "location": "Online",
    "prize_value": 120000
   },
@@ -42,7 +42,7 @@
    "prize": "$ 65,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 1446,
+   "participants": 1516,
    "location": "Online",
    "prize_value": 65000
   },
@@ -53,7 +53,7 @@
    "prize": "$ 50,000",
    "deadline": "Mar 11, 2027",
    "domain": "Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
-   "participants": 450,
+   "participants": 636,
    "location": "Online",
    "prize_value": 50000
   },
@@ -75,7 +75,7 @@
    "prize": "$ 40,000",
    "deadline": "Jan 20, 2027",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 185,
+   "participants": 190,
    "location": "Online",
    "prize_value": 40000
   },
@@ -91,13 +91,24 @@
    "prize_value": 37500
   },
   {
+   "title": "ForgeHacks December 2026",
+   "platform": "Devpost",
+   "url": "https://forgehacks-december-2026.devpost.com/",
+   "prize": "$ 30,901",
+   "deadline": "Dec 27, 2026",
+   "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
+   "participants": 1731,
+   "location": "Online",
+   "prize_value": 30901
+  },
+  {
    "title": "Twilio Voice AI Hackathon",
    "platform": "Devpost",
    "url": "https://twilio.devpost.com/",
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 5845,
+   "participants": 6196,
    "location": "Online",
    "prize_value": 30000
   },
@@ -108,7 +119,7 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 4380,
+   "participants": 4700,
    "location": "Online",
    "prize_value": 25000
   },
@@ -119,7 +130,7 @@
    "prize": "$ 15,000",
    "deadline": "Dec 31, 2026",
    "domain": "Machine Learning/AI, Open Ended, Web",
-   "participants": 1150,
+   "participants": 1205,
    "location": "Online",
    "prize_value": 15000
   },
@@ -130,20 +141,9 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 7443,
+   "participants": 7644,
    "location": "Online",
    "prize_value": 10000
-  },
-  {
-   "title": "Arbiter Hacks V1",
-   "platform": "Devpost",
-   "url": "https://arbiter-hacks-v1.devpost.com/",
-   "prize": "$ 7,800",
-   "deadline": "Dec 21, 2026",
-   "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 2707,
-   "location": "Online",
-   "prize_value": 7800
   },
   {
    "title": "HackTheFashion Global'26",
@@ -152,7 +152,7 @@
    "prize": "$ 5,000",
    "deadline": "Dec 31, 2026",
    "domain": "AR/VR, Beginner Friendly, Machine Learning/AI",
-   "participants": 599,
+   "participants": 647,
    "location": "Online",
    "prize_value": 5000
   },
@@ -174,42 +174,20 @@
    "prize": "$ 4,500",
    "deadline": "Dec 25, 2026",
    "domain": "Beginner Friendly, Open Ended, Machine Learning/AI",
-   "participants": 1577,
+   "participants": 1648,
    "location": "Online",
    "prize_value": 4500
   },
   {
-   "title": "Hackstead: Winterfest",
-   "platform": "Devpost",
-   "url": "https://hackstead.devpost.com/",
-   "prize": "$ 2,930",
-   "deadline": "Dec 20, 2026",
-   "domain": "Beginner Friendly, Machine Learning/AI",
-   "participants": 288,
-   "location": "Online",
-   "prize_value": 2930
-  },
-  {
-   "title": "AI Product Buildathon",
+   "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
    "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
-   "prize": "₹150,000",
-   "deadline": "2026-12-27",
+   "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+   "prize": "₹350,000",
+   "deadline": "2026-12-25",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 39,
+   "participants": 179,
    "location": "India",
-   "prize_value": 1764
-  },
-  {
-   "title": "Agentic Product Hackathon",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
-   "prize": "₹100,000",
-   "deadline": "2026-12-27",
-   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 29,
-   "location": "India",
-   "prize_value": 1176
+   "prize_value": 4117
   },
   {
    "title": "Ai Agent Sprint Hackathon",
@@ -218,18 +196,7 @@
    "prize": "₹100,000",
    "deadline": "2026-12-27",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 49,
-   "location": "India",
-   "prize_value": 1176
-  },
-  {
-   "title": "Agentic AI Hackathon ",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
-   "prize": "₹100,000",
-   "deadline": "2026-12-27",
-   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 41,
+   "participants": 56,
    "location": "India",
    "prize_value": 1176
   },
@@ -240,7 +207,7 @@
    "prize": "$CAD 1,050",
    "deadline": "Dec 26, 2026",
    "domain": "Beginner Friendly, IoT, Machine Learning/AI",
-   "participants": 1743,
+   "participants": 1805,
    "location": "Online",
    "prize_value": 1050
   },
@@ -251,7 +218,7 @@
    "prize": "₹50,000",
    "deadline": "2026-12-21",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 155,
+   "participants": 251,
    "location": "India",
    "prize_value": 588
   },
@@ -262,7 +229,7 @@
    "prize": "$ 500",
    "deadline": "Dec 29, 2026",
    "domain": "Education, Machine Learning/AI, Open Ended",
-   "participants": 452,
+   "participants": 513,
    "location": "Online",
    "prize_value": 500
   },
@@ -273,7 +240,7 @@
    "prize": "₹35,000",
    "deadline": "2027-01-18",
    "domain": "Engineering Students, Postgraduate, Undergraduate",
-   "participants": 28,
+   "participants": 38,
    "location": "India",
    "prize_value": 411
   },
@@ -284,7 +251,7 @@
    "prize": "₹30,000",
    "deadline": "2027-01-06",
    "domain": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate",
-   "participants": 47,
+   "participants": 82,
    "location": "India",
    "prize_value": 352
   },
@@ -295,7 +262,7 @@
    "prize": "₹20,000",
    "deadline": "2026-12-31",
    "domain": "All",
-   "participants": 124,
+   "participants": 155,
    "location": "India",
    "prize_value": 235
   },
@@ -306,18 +273,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1254,
-   "location": "Online",
-   "prize_value": 0
-  },
-  {
-   "title": "STEM2Connect AI Hackathon",
-   "platform": "Devpost",
-   "url": "https://stem2connect-online-hackathon.devpost.com/",
-   "prize": "$ 0",
-   "deadline": "Dec 20, 2026",
-   "domain": "Beginner Friendly, Education, Web",
-   "participants": 913,
+   "participants": 1269,
    "location": "Online",
    "prize_value": 0
   },
@@ -328,7 +284,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 559,
+   "participants": 561,
    "location": "Online",
    "prize_value": 0
   },
@@ -339,7 +295,7 @@
    "prize": "$ 0",
    "deadline": "Feb 15, 2027",
    "domain": "Databases, Web, Beginner Friendly",
-   "participants": 506,
+   "participants": 523,
    "location": "Online",
    "prize_value": 0
   },
@@ -350,7 +306,7 @@
    "prize": "$ 0",
    "deadline": "Dec 24, 2026",
    "domain": "Machine Learning/AI, Beginner Friendly, Low/No Code",
-   "participants": 435,
+   "participants": 447,
    "location": "Online",
    "prize_value": 0
   },
@@ -359,20 +315,9 @@
    "platform": "Devpost",
    "url": "https://creators-ai-winter-challenge.devpost.com/",
    "prize": "$ 0",
-   "deadline": "Dec 20, 2026",
+   "deadline": "Dec 21, 2026",
    "domain": "Enterprise, Fintech, Productivity",
-   "participants": 367,
-   "location": "Online",
-   "prize_value": 0
-  },
-  {
-   "title": "OVO Hack 48",
-   "platform": "Devpost",
-   "url": "https://ovo-hack-48.devpost.com/",
-   "prize": "$ 0",
-   "deadline": "Dec 20, 2026",
-   "domain": "Beginner Friendly, Machine Learning/AI, Productivity",
-   "participants": 261,
+   "participants": 378,
    "location": "Online",
    "prize_value": 0
   },
@@ -383,7 +328,18 @@
    "prize": "$ 0",
    "deadline": "Dec 27, 2026",
    "domain": "AR/VR, Beginner Friendly, Design",
-   "participants": 220,
+   "participants": 246,
+   "location": "Online",
+   "prize_value": 0
+  },
+  {
+   "title": "NeuroQuest - Exploring the Science of the Mind",
+   "platform": "Devpost",
+   "url": "https://neuro-quest.devpost.com/",
+   "prize": "$ 0",
+   "deadline": "Dec 26, 2026",
+   "domain": "Databases, Design",
+   "participants": 182,
    "location": "Online",
    "prize_value": 0
   },
