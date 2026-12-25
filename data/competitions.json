@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-24T09:13:03.455436+00:00",
- "count": 35,
+ "fetched_at": "2026-12-25T09:24:32.996591+00:00",
+ "count": 34,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,7 +31,7 @@
    "prize": "$ 66,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 1962,
+   "participants": 2039,
    "location": "Online",
    "prize_value": 66000
   },
@@ -42,7 +42,7 @@
    "prize": "$ 50,000",
    "deadline": "Mar 11, 2027",
    "domain": "Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
-   "participants": 1451,
+   "participants": 2107,
    "location": "Online",
    "prize_value": 50000
   },
@@ -64,7 +64,7 @@
    "prize": "$ 40,000",
    "deadline": "Jan 20, 2027",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 232,
+   "participants": 236,
    "location": "Online",
    "prize_value": 40000
   },
@@ -86,7 +86,7 @@
    "prize": "$ 33,001",
    "deadline": "Dec 27, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
-   "participants": 2208,
+   "participants": 2332,
    "location": "Online",
    "prize_value": 33001
   },
@@ -97,7 +97,7 @@
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 7664,
+   "participants": 8061,
    "location": "Online",
    "prize_value": 30000
   },
@@ -108,7 +108,7 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 5554,
+   "participants": 5779,
    "location": "Online",
    "prize_value": 25000
   },
@@ -119,7 +119,7 @@
    "prize": "$ 15,000",
    "deadline": "Dec 31, 2026",
    "domain": "Machine Learning/AI, Open Ended, Web",
-   "participants": 1368,
+   "participants": 1427,
    "location": "Online",
    "prize_value": 15000
   },
@@ -130,7 +130,7 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 8676,
+   "participants": 9040,
    "location": "Online",
    "prize_value": 10000
   },
@@ -141,7 +141,7 @@
    "prize": "₹500,000",
    "deadline": "2027-02-14",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 32,
+   "participants": 102,
    "location": "India",
    "prize_value": 5882
   },
@@ -150,9 +150,9 @@
    "platform": "Devpost",
    "url": "https://hackthefashion-global-26.devpost.com/",
    "prize": "$ 5,000",
-   "deadline": "Dec 31, 2026",
+   "deadline": "Jan 21, 2027",
    "domain": "AR/VR, Beginner Friendly, Machine Learning/AI",
-   "participants": 785,
+   "participants": 821,
    "location": "Online",
    "prize_value": 5000
   },
@@ -174,7 +174,7 @@
    "prize": "$ 4,500",
    "deadline": "Dec 25, 2026",
    "domain": "Beginner Friendly, Open Ended, Machine Learning/AI",
-   "participants": 1823,
+   "participants": 1899,
    "location": "Online",
    "prize_value": 4500
   },
@@ -185,31 +185,9 @@
    "prize": "$ 2,500",
    "deadline": "Jan 25, 2027",
    "domain": "AR/VR, Machine Learning/AI, Design",
-   "participants": 238,
+   "participants": 396,
    "location": "Online",
    "prize_value": 2500
-  },
-  {
-   "title": "Winter Data analytics Hackathon",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
-   "prize": "₹135,000",
-   "deadline": "2026-12-27",
-   "domain": "All",
-   "participants": 389,
-   "location": "India",
-   "prize_value": 1588
-  },
-  {
-   "title": "Hackcelerate '27 - National Level 24-Hour Innovation Hackathon",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
-   "prize": "₹100,000",
-   "deadline": "2027-01-20",
-   "domain": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate",
-   "participants": 59,
-   "location": "India",
-   "prize_value": 1176
   },
   {
    "title": "GenHacks",
@@ -218,7 +196,7 @@
    "prize": "$CAD 1,050",
    "deadline": "Dec 26, 2026",
    "domain": "Beginner Friendly, IoT, Machine Learning/AI",
-   "participants": 1985,
+   "participants": 2081,
    "location": "Online",
    "prize_value": 1050
   },
@@ -229,9 +207,20 @@
    "prize": "$ 500",
    "deadline": "Dec 29, 2026",
    "domain": "Education, Machine Learning/AI, Open Ended",
-   "participants": 639,
+   "participants": 712,
    "location": "Online",
    "prize_value": 500
+  },
+  {
+   "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
+   "platform": "Unstop",
+   "url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
+   "prize": "₹30,000",
+   "deadline": "2027-01-20",
+   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "participants": 6,
+   "location": "India",
+   "prize_value": 352
   },
   {
    "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
@@ -240,7 +229,7 @@
    "prize": "₹15,000",
    "deadline": "2027-01-01",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 8,
+   "participants": 24,
    "location": "India",
    "prize_value": 176
   },
@@ -251,7 +240,7 @@
    "prize": "₹15,000",
    "deadline": "2027-01-21",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 17,
+   "participants": 26,
    "location": "India",
    "prize_value": 176
   },
@@ -262,18 +251,18 @@
    "prize": "₹15,000",
    "deadline": "2027-01-21",
    "domain": "All",
-   "participants": 11,
+   "participants": 22,
    "location": "India",
    "prize_value": 176
   },
   {
-   "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+   "title": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
    "platform": "Unstop",
    "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
    "prize": "₹5,000",
-   "deadline": "2027-02-25",
+   "deadline": "2027-01-31",
    "domain": "All",
-   "participants": 10,
+   "participants": 49,
    "location": "India",
    "prize_value": 58
   },
@@ -284,7 +273,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1314,
+   "participants": 1324,
    "location": "Online",
    "prize_value": 0
   },
@@ -295,7 +284,7 @@
    "prize": "$ 0",
    "deadline": "Feb 15, 2027",
    "domain": "Databases, Web, Beginner Friendly",
-   "participants": 605,
+   "participants": 624,
    "location": "Online",
    "prize_value": 0
   },
@@ -306,18 +295,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 575,
-   "location": "Online",
-   "prize_value": 0
-  },
-  {
-   "title": "FRONTIER//26",
-   "platform": "Devpost",
-   "url": "https://frontier26.devpost.com/",
-   "prize": "$ 0",
-   "deadline": "Dec 24, 2026",
-   "domain": "Machine Learning/AI, Beginner Friendly, Low/No Code",
-   "participants": 517,
+   "participants": 579,
    "location": "Online",
    "prize_value": 0
   },
@@ -326,9 +304,9 @@
    "platform": "Devpost",
    "url": "https://creators-ai-winter-challenge.devpost.com/",
    "prize": "$ 0",
-   "deadline": "Dec 24, 2026",
+   "deadline": "Dec 25, 2026",
    "domain": "Enterprise, Fintech, Productivity",
-   "participants": 404,
+   "participants": 421,
    "location": "Online",
    "prize_value": 0
   },
@@ -339,7 +317,7 @@
    "prize": "$ 0",
    "deadline": "Dec 27, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
-   "participants": 302,
+   "participants": 313,
    "location": "Online",
    "prize_value": 0
   },
@@ -350,7 +328,7 @@
    "prize": "$ 0",
    "deadline": "Dec 27, 2026",
    "domain": "Beginner Friendly, Fintech, Machine Learning/AI",
-   "participants": 245,
+   "participants": 269,
    "location": "Online",
    "prize_value": 0
   },
@@ -361,7 +339,18 @@
    "prize": "$ 0",
    "deadline": "Dec 28, 2026",
    "domain": "Beginner Friendly, Machine Learning/AI, Social Good",
-   "participants": 224,
+   "participants": 231,
+   "location": "Online",
+   "prize_value": 0
+  },
+  {
+   "title": "NeuroQuest - Exploring the Science of the Mind",
+   "platform": "Devpost",
+   "url": "https://neuro-quest.devpost.com/",
+   "prize": "$ 0",
+   "deadline": "Dec 26, 2026",
+   "domain": "Beginner Friendly, Health, Machine Learning/AI",
+   "participants": 223,
    "location": "Online",
    "prize_value": 0
   },
