@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-25T09:24:32.996591+00:00",
+ "fetched_at": "2026-12-26T08:57:16.926227+00:00",
  "count": 400,
  "jobs": [
-  {
-   "title": "Forward Deployed Engineer, Agentic Platform Japan",
-   "company": "Cohere",
-   "location": "Japan · Remote",
-   "url": "https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
-   "source": "Ashby · Cohere",
-   "posted_at": "2026-12-21T11:18:00.780+00:00",
-   "salary": null,
-   "desc": "",
-   "tags": [
-    "Engineering & Infra",
-    "Engineering"
-   ],
-   "score": 96
-  },
   {
    "title": "Forward Deployed Engineer, Agentic Platform",
    "company": "Cohere",
@@ -33,16 +18,19 @@
    "score": 95
   },
   {
-   "title": "Forward Deployed Engineer (FDE)",
-   "company": "Databricks",
-   "location": "Remote - India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-24T01:15:16-05:00",
+   "title": "Forward Deployed Engineer, Agentic Platform Japan",
+   "company": "Cohere",
+   "location": "Japan · Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-12-21T11:18:00.780+00:00",
    "salary": null,
    "desc": "",
-   "tags": [],
-   "score": 82
+   "tags": [
+    "Engineering & Infra",
+    "Engineering"
+   ],
+   "score": 92
   },
   {
    "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
@@ -58,6 +46,18 @@
     "Forward Deployed Engineering"
    ],
    "score": 80
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE)",
+   "company": "Databricks",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-24T01:15:16-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 77
   },
   {
    "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector",
@@ -99,20 +99,6 @@
    "score": 76
   },
   {
-   "title": "Forward Deployed Engineer – Agentic AI",
-   "company": "SFEIR",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-agentic-ai-paris-306700",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T06:27:25+00:00",
-   "salary": null,
-   "desc": "Tout le monde parle d'IA Agentique, peu savent la faire survivre en production. En tant que Forward Deployed Engineer, tu n'es pas dans un laboratoire : tu es notre force de frappe déployée au cœur du SI de nos clients. chez SFEIR, tu incarnes l'Architecte qui transforme l'ambiguïté technologique en impact métier. SFEIR en 30 secondes 950 consultants passionnés par la tech et augmentés par l'IA 8 agences en France, au Luxembourg et à Bruxelles Partenaire Anthropic Preferred (+300 certifiés) 15 ans de partenariat Google Cloud + AWS, Scaleway, S3NS, Databricks, Snowflake, Confluent, DBT +90 clie",
-   "tags": [
-    "AI"
-   ],
-   "score": 75
-  },
-  {
    "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
    "company": "Databricks",
    "location": "Bengaluru, India",
@@ -138,6 +124,20 @@
     "Agent Infra"
    ],
    "score": 73
+  },
+  {
+   "title": "AI Process Forward Deployed Engineer",
+   "company": "Camunda",
+   "location": "Remote · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T03:40:20+00:00",
+   "salary": null,
+   "desc": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of som",
+   "tags": [
+    "Sales"
+   ],
+   "score": 72
   },
   {
    "title": "Forward Deployed Engineer, Agentic Platform (Europe)",
@@ -182,20 +182,6 @@
    "score": 70
   },
   {
-   "title": "Forward Deployed AI Engineer (f/m/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/forward-deployed-ai-engineer-parsdorf-bavaria-18503",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:55:38+00:00",
-   "salary": null,
-   "desc": "<p><strong>Mission Brief&nbsp;</strong></p> <p><span class=\"TextRun SCXW91886055 BCX0\" lang=\"EN-GB\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW91886055 BCX0\">Work</span><span class=\"NormalTextRun SCXW91886055 BCX0\"> with propulsion, structures, avionics, production and other expert teams to turn difficult engineering and manufacturing problems into working AI products. You will discover the real workflow, build hands-on, prove value against a baseline and leave behind a trusted solution, reusable components and clear ownership.</span></span><span class=\"EOP Selected SCXW91886055 BCX0\"",
-   "tags": [
-    "AI & Data Transformation"
-   ],
-   "score": 68
-  },
-  {
    "title": "HN: Freelance Senior Software Engineers — AI Coding Agent Evalua",
    "company": "",
    "location": "see post",
@@ -206,20 +192,6 @@
    "desc": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.com/",
    "tags": [],
    "score": 68
-  },
-  {
-   "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-   "company": "Camunda",
-   "location": "Remote · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T09:40:16+00:00",
-   "salary": null,
-   "desc": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of som",
-   "tags": [
-    "Finance"
-   ],
-   "score": 66
   },
   {
    "title": "HN: Via Agentic",
@@ -259,21 +231,6 @@
    "desc": "",
    "tags": [],
    "score": 65
-  },
-  {
-   "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
-   "company": "Cohere",
-   "location": "Ottawa · Remote",
-   "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
-   "source": "Ashby · Cohere",
-   "posted_at": "2026-12-18T01:41:50.248+00:00",
-   "salary": "CA$215K – CA$385K • Offers Equity",
-   "desc": "",
-   "tags": [
-    "Engineering & Infra",
-    "Infrastructure"
-   ],
-   "score": 64
   },
   {
    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
@@ -390,6 +347,21 @@
    "salary": null,
    "desc": "",
    "tags": [],
+   "score": 61
+  },
+  {
+   "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+   "company": "Cohere",
+   "location": "Ottawa · Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-12-18T01:41:50.248+00:00",
+   "salary": "CA$215K – CA$385K • Offers Equity",
+   "desc": "",
+   "tags": [
+    "Engineering & Infra",
+    "Infrastructure"
+   ],
    "score": 61
   },
   {
@@ -597,18 +569,30 @@
    "score": 54
   },
   {
-   "title": "Data Engineer",
-   "company": "European Dynamics",
-   "location": "Paris, France · Remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+   "title": "Senior AI Engineer",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-ai-engineer-1465",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T17:20:04+00:00",
+   "posted_at": "2026-12-25T15:55:24+00:00",
    "salary": null,
-   "desc": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks Develop and maintain data pipelines, data marts, ETL processes, data transformations and data export processes; Design and implement analytical data models, including data historization and data lineage; Implement and maintain data quality controls, validation mechanisms and mo",
+   "desc": "<h2 data-pm-slice=\"1 1 []\">Senior AI Engineer</h2> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p><strong>Empower the next frontier of AI with Capco. Shape, build and deliver future-ready generative systems.</strong></p> <h3>The Role</h3> <p>We’re looking for a Senior AI Engineer (Senior/Principal Consultant) to join our Technology Delivery team. You’ll combine AI/ML engineering and software development expertise to design, build and deploy advanced generative AI and agentic systems for lead",
    "tags": [
-    "Computer Software",
-    "PRD",
-    "Remote"
+    "Tech & Engineering"
+   ],
+   "score": 53
+  },
+  {
+   "title": "Lead AI Engineer",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/lead-ai-engineer-482965",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<p data-start=\"101\" data-end=\"238\"><strong data-start=\"101\" data-end=\"144\">Lead AI Engineer&nbsp;</strong><br data-start=\"144\" data-end=\"147\">Location: London (Hybrid) | <strong data-start=\"175\" data-end=\"192\">Practice Area</strong>: Technology &amp; Engineering | Type: Permanent</p> <p data-start=\"240\" data-end=\"346\"><strong data-start=\"240\" data-end=\"346\">Empower the next frontier of AI with Capco. Shape, build, and deliver future-ready generative systems.</strong></p> <p data-start=\"348\" data-end=\"857\"><strong data-start=\"348\" data-end=\"360\">The Role</strong><br data-start=\"360\" data-end=\"3",
+   "tags": [
+    "Tech & Engineering"
    ],
    "score": 53
   },
@@ -647,22 +631,6 @@
    "desc": "",
    "tags": [],
    "score": 53
-  },
-  {
-   "title": "Data Engineer – Azure Databricks / Data Lakehouse",
-   "company": "Coopers Group AG",
-   "location": "Zürich · Remote",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T11:00:41+00:00",
-   "salary": null,
-   "desc": "................ Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse. Deine Aufgaben: Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databricks Umsetzung von Data-Engineering- und AI-Engineering-Lösungen Entwicklung und Optimierung von Spark-Anwendungen für Batch- und Streaming-Verarbeitung Implementierung und Optimierung von Datenpartitionierung sowie Performance- und Verarbeitungsprozessen Arbeit mit Azure-Databricks-Funktionen wie Unity Catalog, Jobs und Databricks Asset Bu",
-   "tags": [
-    "Remote",
-    "Data Processing",
-    "Data Engineer"
-   ],
-   "score": 52
   },
   {
    "title": "Forward Deployed Engineer - Dublin",
@@ -785,21 +753,6 @@
    "score": 52
   },
   {
-   "title": "Adoption Specialist - Infrastructure & Agentic",
-   "company": "Cohere",
-   "location": "Toronto · Remote",
-   "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2",
-   "source": "Ashby · Cohere",
-   "posted_at": "2026-11-09T22:25:20.366+00:00",
-   "salary": "CA$180K – CA$250K • Multiple Ranges",
-   "desc": "",
-   "tags": [
-    "Revenue",
-    "Revenue"
-   ],
-   "score": 52
-  },
-  {
    "title": "Software Engineer - Core Platform (Agent Infra)",
    "company": "Baseten",
    "location": "San Francisco · Remote",
@@ -857,21 +810,6 @@
    "score": 51
   },
   {
-   "title": "Applied AI Engineer, Large Enterprise",
-   "company": "OpenAI",
-   "location": "Munich, Germany · Remote",
-   "url": "https://jobs.ashbyhq.com/openai/0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
-   "source": "Ashby · OpenAI",
-   "posted_at": "2026-11-09T13:58:27.834+00:00",
-   "salary": null,
-   "desc": "",
-   "tags": [
-    "Go To Market",
-    "Technical Success"
-   ],
-   "score": 50
-  },
-  {
    "title": "Applied AI Engineer, Startups (Korean-speaking)",
    "company": "OpenAI",
    "location": "Seoul, South Korea · Remote",
@@ -902,16 +840,17 @@
    "score": 50
   },
   {
-   "title": "Forward Deployed Engineer – Anthropic & Claude",
-   "company": "SFEIR",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-anthropic-claude-paris-225817",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T06:27:25+00:00",
+   "posted_at": "2026-12-25T15:31:28+00:00",
    "salary": null,
-   "desc": "En tant que Forward Deployed Engineer (Anthropic), tu n'es pas dans un laboratoire : tu es notre force de frappe déployée au cœur du SI de nos clients pour industrialiser des architectures basées sur la famille Claude. Chez SFEIR, tu incarnes l'Architecte qui transforme l'ambiguïté technologique en impact métier. SFEIR en 30 secondes 950 consultants passionnés par la tech et augmentés par l'IA 8 agences en France, au Luxembourg et à Bruxelles Partenaire Anthropic Preferred (+300 certifiés) 15 ans de partenariat Google Cloud + AWS (Bedrock), Scaleway, S3NS, Databricks, Snowflake, Confluent, DBT",
+   "desc": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performa",
    "tags": [
-    "AI"
+    "Customer Cluster Finance",
+    "Remote"
    ],
    "score": 49
   },
@@ -967,21 +906,6 @@
    "score": 49
   },
   {
-   "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
-   "company": "OpenAI",
-   "location": "New York City · Remote",
-   "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904",
-   "source": "Ashby · OpenAI",
-   "posted_at": "2026-12-17T19:41:45.729+00:00",
-   "salary": "$234K – $260K • Offers Equity",
-   "desc": "",
-   "tags": [
-    "Go To Market",
-    "Ads Solutions"
-   ],
-   "score": 48
-  },
-  {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "company": "Databricks",
    "location": "Remote - France",
@@ -1007,20 +931,6 @@
     "Storage Platform"
    ],
    "score": 48
-  },
-  {
-   "title": "Senior Solutions Engineer, Enterprise",
-   "company": "Tailscale",
-   "location": "",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tailscale/senior-solutions-engineer-enterprise-19375",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T18:55:23+00:00",
-   "salary": null,
-   "desc": "<div class=\"content-intro\"><p>Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp;<em data-stringify-type=\"italic\">Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. </em><em data-stringify-type=\"italic\">We encourage you to help us break that statistic!</em></p> <p><strong>About Tailscale&nbsp;</strong></p> <p>Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people ",
-   "tags": [
-    "Sales"
-   ],
-   "score": 47
   },
   {
    "title": "HN: Hi Viktor, I'm a backend and applied AI engineer in Kolkata",
@@ -1065,21 +975,6 @@
    "score": 47
   },
   {
-   "title": "Principal Applied AI Engineer, ChatSRE",
-   "company": "OpenAI",
-   "location": "Mountain View · Remote",
-   "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
-   "source": "Ashby · OpenAI",
-   "posted_at": "2026-12-18T00:26:54.446+00:00",
-   "salary": "$385K – $425K • Offers Equity",
-   "desc": "",
-   "tags": [
-    "Applied AI",
-    "Applied AI Engineering"
-   ],
-   "score": 47
-  },
-  {
    "title": "Research Engineer / Scientist, Data & Evals",
    "company": "Harvey",
    "location": "San Francisco · Remote",
@@ -1095,34 +990,6 @@
    "score": 47
   },
   {
-   "title": "Agentic Databricks Engineer – Data Engineering (m/f/d)",
-   "company": "Ultratendency",
-   "location": "Magdeburg, Saxony-Anhalt",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/agentic-databricks-engineer-data-engineering-magdeburg-saxony-anhalt-253379",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T06:55:19+00:00",
-   "salary": null,
-   "desc": "<p><span data-contrast=\"none\">Du begleitest große Unternehmen beim Wechsel zu Azure Databricks und schulst ihre Teams. Den Großteil des Codes schreiben KI-Agenten auf unserer eigenen Plattform. Du entwirfst die Pipelines, steuerst die Agenten und prüfst, ob die Daten nach der Migration stimmen.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:120,&quot;335559740&quot;:264}\">&nbsp;</span></p> <p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">Deine Aufgaben</span></span></strong><span data-ccp-props=\"{&quot;134245418&quot",
-   "tags": [
-    "Engineering"
-   ],
-   "score": 46
-  },
-  {
-   "title": "AI Solutions Engineer, Business Automation (f/m/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:55:38+00:00",
-   "salary": null,
-   "desc": "<p><strong>Mission Brief&nbsp;</strong></p> <p><span class=\"TextRun SCXW91886055 BCX0\" lang=\"EN-GB\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW91886055 BCX0\"><span class=\"TextRun SCXW186078344 BCX0\" lang=\"EN-GB\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW186078344 BCX0\">Remove process debt and turn repetitive business work into reliable digital workflows. You will embed briefly with teams such as Talent, Finance, Legal and Commercial, automate with Isar’s existing AI and integration stack, and take selected special missions from an ambiguous idea to a tested prototype and a c",
-   "tags": [
-    "AI & Data Transformation"
-   ],
-   "score": 46
-  },
-  {
    "title": "Application Security Engineer - Agents platform",
    "company": "ElevenLabs",
    "location": "United Kingdom · Remote",
@@ -1135,30 +1002,6 @@
     "Engineering & Product",
     "Security Engineering"
    ],
-   "score": 46
-  },
-  {
-   "title": "Senior Solutions Engineer, Acquisition | Central | Remote",
-   "company": "Grafana Labs",
-   "location": "United States (Remote)",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239646004",
-   "source": "Greenhouse · Grafana Labs",
-   "posted_at": "2026-12-21T16:27:46-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 46
-  },
-  {
-   "title": "Senior Solutions Engineer | France | Remote",
-   "company": "Grafana Labs",
-   "location": "France (Remote)",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004",
-   "source": "Greenhouse · Grafana Labs",
-   "posted_at": "2026-12-21T07:46:11-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
    "score": 46
   },
   {
@@ -1222,6 +1065,21 @@
    "score": 46
   },
   {
+   "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
+   "company": "OpenAI",
+   "location": "New York City · Remote",
+   "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904",
+   "source": "Ashby · OpenAI",
+   "posted_at": "2026-12-17T19:41:45.729+00:00",
+   "salary": "$234K – $260K • Offers Equity",
+   "desc": "",
+   "tags": [
+    "Go To Market",
+    "Ads Solutions"
+   ],
+   "score": 45
+  },
+  {
    "title": "Machine Learning Engineer, Growth",
    "company": "OpenAI",
    "location": "San Francisco · Remote",
@@ -1237,16 +1095,19 @@
    "score": 44
   },
   {
-   "title": "Staff Software Engineer, GTM AI Engineering",
-   "company": "Anthropic",
-   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
+   "title": "Principal Applied AI Engineer, ChatSRE",
+   "company": "OpenAI",
+   "location": "Mountain View · Remote",
+   "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+   "source": "Ashby · OpenAI",
+   "posted_at": "2026-12-18T00:26:54.446+00:00",
+   "salary": "$385K – $425K • Offers Equity",
    "desc": "",
-   "tags": [],
-   "score": 43
+   "tags": [
+    "Applied AI",
+    "Applied AI Engineering"
+   ],
+   "score": 44
   },
   {
    "title": "Forward Deployed Software Engineer - SF",
@@ -1489,18 +1350,6 @@
    "score": 43
   },
   {
-   "title": "Senior Analytics Engineer, R&D",
-   "company": "Fivetran",
-   "location": "PHL - Remote",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
-   "source": "Greenhouse · Fivetran",
-   "posted_at": "2026-12-23T17:54:05-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 43
-  },
-  {
    "title": "Forward Deployed Engineer, Infrastructure Specialist (Canada)",
    "company": "Cohere",
    "location": "Toronto · Remote",
@@ -1675,21 +1524,6 @@
    "score": 42
   },
   {
-   "title": "Staff Software Engineer, Agentic Analytics",
-   "company": "Cohere",
-   "location": "United States · Remote",
-   "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64",
-   "source": "Ashby · Cohere",
-   "posted_at": "2026-11-09T18:42:43.613+00:00",
-   "salary": "$250K – $325K • Offers Equity • Multiple Ranges",
-   "desc": "",
-   "tags": [
-    "Data & Analytics ",
-    "Data Analytics & Insights "
-   ],
-   "score": 42
-  },
-  {
    "title": "Staff Software Engineer, Computer Use Agents",
    "company": "Decagon",
    "location": "San Francisco · Remote",
@@ -1705,12 +1539,24 @@
    "score": 42
   },
   {
-   "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
+   "title": "Senior Solutions Engineer, Acquisition | Central | Remote",
    "company": "Grafana Labs",
    "location": "United States (Remote)",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239646004",
    "source": "Greenhouse · Grafana Labs",
-   "posted_at": "2026-12-17T10:57:52-05:00",
+   "posted_at": "2026-12-21T16:27:46-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 42
+  },
+  {
+   "title": "Senior Solutions Engineer | France | Remote",
+   "company": "Grafana Labs",
+   "location": "France (Remote)",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004",
+   "source": "Greenhouse · Grafana Labs",
+   "posted_at": "2026-12-21T07:46:11-05:00",
    "salary": null,
    "desc": "",
    "tags": [],
@@ -1760,20 +1606,6 @@
     "Solutions Engineering"
    ],
    "score": 42
-  },
-  {
-   "title": "Senior Product Manager: Agent Tools",
-   "company": "Constructor",
-   "location": "Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T12:40:14+00:00",
-   "salary": null,
-   "desc": "Senior Product Manager, Agent Tools About You You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make mistakes. You can make simple controls for these mistakes that a non-technical user trusts. You check the numbers before you show them. You write a clear brief quickly, so that a small team can start work. About Us Constructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics li",
-   "tags": [
-    "Product"
-   ],
-   "score": 41
   },
   {
    "title": "Partner Applied AI Engineer",
@@ -1905,6 +1737,32 @@
    "score": 41
   },
   {
+   "title": "Senior Data Engineer - AWS",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<h1>Senior Data Engineer – AWS</h1> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p><strong>Build secure, scalable AWS data platforms that power the future of financial services.</strong></p> <h2>The Role</h2> <p>We're looking for a Senior Data Engineer with AWS expertise to join our growing team of engineering experts delivering next-generation transformation for Tier 1 financial services clients.</p> <p>You'll play a key role in designing, building and deploying cloud-based data pipelines t",
+   "tags": [
+    "Tech & Engineering"
+   ],
+   "score": 40
+  },
+  {
+   "title": "Staff Software Engineer, GTM AI Engineering",
+   "company": "Anthropic",
+   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 40
+  },
+  {
    "title": "Software Engineer, Compute - Storage",
    "company": "OpenAI",
    "location": "San Francisco · Remote",
@@ -1917,6 +1775,18 @@
     "Scaling",
     "Compute"
    ],
+   "score": 39
+  },
+  {
+   "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
+   "company": "Grafana Labs",
+   "location": "United States (Remote)",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004",
+   "source": "Greenhouse · Grafana Labs",
+   "posted_at": "2026-12-17T10:57:52-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
    "score": 39
   },
   {
@@ -1953,76 +1823,6 @@
    "salary": null,
    "desc": "Forward Deployed Engineer Location: Amsterdam (hybrid) · Employment type: full-time (40 h/week) · Seniority: Senior Consultant to Manager (minimum 5 years’ work experience) · Visa sponsorship available A little bit about us Riverflex was founded in Amsterdam and London in 2018 and has grown into a global team of consultants united by one mission: to help courageous leaders drive intelligent transformation. We integrate three service pillars - strategy & transformation consulting that Creates Change, talent services that Build Teams, and business-accelerating AI products that Augment Intelligen",
    "tags": [],
-   "score": 38
-  },
-  {
-   "title": "Forward Deployed Solution Strategist  (Germany)",
-   "company": "Lyric",
-   "location": "DACH",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyric/forward-deployed-solution-strategist-germany-dach-302113",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:16+00:00",
-   "salary": null,
-   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
-   "tags": [
-    "Customer Success / Professional Services"
-   ],
-   "score": 38
-  },
-  {
-   "title": "Forward Deployed Engagement Lead (Germany)",
-   "company": "Lyric",
-   "location": "DACH",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyric/forward-deployed-engagement-lead-germany-dach-252505",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:16+00:00",
-   "salary": null,
-   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
-   "tags": [
-    "Customer Success / Professional Services"
-   ],
-   "score": 38
-  },
-  {
-   "title": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise",
-   "company": "SFEIR",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T06:27:25+00:00",
-   "salary": null,
-   "desc": "En tant que Forward Deployed Engineer (Google Cloud / Gemini), tu n'es pas dans un laboratoire : tu es notre force de frappe déployée au cœur du SI de nos clients pour industrialiser l'écosystème IA de Google Cloud. Chez SFEIR, tu incarnes l'Architecte qui transforme l'ambiguïté technologique en impact métier. SFEIR en 30 secondes 950 consultants passionnés par la tech et augmentés par l'IA 8 agences en France, au Luxembourg et à Bruxelles 15 ans de partenariat Google Cloud — 150 certifiés Google Cloud, 30 Google Authorized Trainers, 7 Google Developer Experts (GDE) Partenaire Anthropic Prefer",
-   "tags": [
-    "AI"
-   ],
-   "score": 38
-  },
-  {
-   "title": "Forward Deployed Engagement Lead (Netherlands)",
-   "company": "Lyric",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-engagement-lead-netherlands-amsterdam-346974",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:14+00:00",
-   "salary": null,
-   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
-   "tags": [
-    "Customer Success / Professional Services"
-   ],
-   "score": 38
-  },
-  {
-   "title": "Forward Deployed Solution Strategist  (Netherlands)",
-   "company": "Lyric",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:14+00:00",
-   "salary": null,
-   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
-   "tags": [
-    "Customer Success / Professional Services"
-   ],
    "score": 38
   },
   {
@@ -2113,18 +1913,15 @@
    "score": 38
   },
   {
-   "title": "Engineering Manager, FDE Agentic Platform",
-   "company": "Cohere",
-   "location": "Canada · Remote",
-   "url": "https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512",
-   "source": "Ashby · Cohere",
-   "posted_at": "2026-12-17T23:25:44.675+00:00",
-   "salary": "$340K – $415K • Offers Equity",
+   "title": "Senior Analytics Engineer, R&D",
+   "company": "Fivetran",
+   "location": "PHL - Remote",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+   "source": "Greenhouse · Fivetran",
+   "posted_at": "2026-12-23T17:54:05-05:00",
+   "salary": null,
    "desc": "",
-   "tags": [
-    "Engineering & Infra",
-    "Engineering"
-   ],
+   "tags": [],
    "score": 38
   },
   {
@@ -2140,27 +1937,17 @@
    "score": 38
   },
   {
-   "title": "HN: Stealth AI agents startup (Brazil)",
-   "company": "",
-   "location": "see post",
-   "url": "https://news.ycombinator.com/item?id=50840520",
-   "source": "HN Who's Hiring",
-   "posted_at": "2026-12-10T16:38:47Z",
+   "title": "Senior Azure Data Engineer (Databricks)",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-341061",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
    "salary": null,
-   "desc": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6... We're building a team of AI agents for creators and companies: diagnosing a profile and its niche, predicting which scripts will perform before they're posted, creating and editing content (image, carousel, video, digital twin) through conversation only, and publishing across platforms on autopilot or with an approval step. It should keep improving cycle after cycle. We're choosing our technical co-founder through a",
-   "tags": [],
-   "score": 37
-  },
-  {
-   "title": "Security Data Engineer",
-   "company": "Anthropic",
-   "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
+   "desc": "<h1>Senior Azure Data Engineer (Databricks)</h1> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p><strong>Build scalable Azure and Databricks data platforms that transform how financial services organisations use data.</strong></p> <h2>The Role</h2> <p>As a Senior Azure Data Engineer (Databricks) at Capco, you'll play a hands-on role in designing, building and deploying scalable, secure data engineering pipelines using the Databricks platform on Azure.</p> <p>You'll partner with clients to und",
+   "tags": [
+    "Tech & Engineering"
+   ],
    "score": 37
   },
   {
@@ -2434,6 +2221,21 @@
    "score": 37
   },
   {
+   "title": "Adoption Specialist - Infrastructure & Agentic",
+   "company": "Cohere",
+   "location": "Toronto · Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-11-09T22:25:20.366+00:00",
+   "salary": "CA$180K – CA$250K • Multiple Ranges",
+   "desc": "",
+   "tags": [
+    "Revenue",
+    "Revenue"
+   ],
+   "score": 37
+  },
+  {
    "title": "Member of Technical Staff (Answer Quality & Evals)",
    "company": "Perplexity",
    "location": "San Francisco · Remote",
@@ -2523,34 +2325,6 @@
    "score": 36
   },
   {
-   "title": "Graduate Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T15:40:14+00:00",
-   "salary": null,
-   "desc": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from",
-   "tags": [
-    "Engineering"
-   ],
-   "score": 36
-  },
-  {
-   "title": "Senior Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T15:40:14+00:00",
-   "salary": null,
-   "desc": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capi",
-   "tags": [
-    "Engineering"
-   ],
-   "score": 36
-  },
-  {
    "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
    "company": "CESI",
    "location": "Labège, Occitanie, France",
@@ -2567,14 +2341,14 @@
   {
    "title": "Senior AI Engineer",
    "company": "Paddle",
-   "location": "UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/paddle/senior-ai-engineer-uk-203282",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T18:40:12+00:00",
+   "location": "Ireland,  Portugal,  UK",
+   "url": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
+   "source": "Jobicy",
+   "posted_at": "2026-12-25T20:21:42+00:00",
    "salary": null,
-   "desc": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk",
+   "desc": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle takes on full liability for selling globally, from…",
    "tags": [
-    "Product & Engineering"
+    "Software Engineering"
    ],
    "score": 36
   },
@@ -2605,21 +2379,6 @@
    "tags": [
     "Applied Engineering",
     "Applied Engineering"
-   ],
-   "score": 36
-  },
-  {
-   "title": "Solutions Engineer (Central Region)",
-   "company": "Braintrust",
-   "location": "Austin · Remote",
-   "url": "https://jobs.ashbyhq.com/Braintrust/0a099dbd-0972-426c-ba10-fc280135de43",
-   "source": "Ashby · Braintrust",
-   "posted_at": "2026-11-09T23:31:26.594+00:00",
-   "salary": null,
-   "desc": "",
-   "tags": [
-    "GTM",
-    "Solutions Engineers"
    ],
    "score": 36
   },
@@ -2726,6 +2485,21 @@
    "score": 35
   },
   {
+   "title": "Applied AI Engineer, Large Enterprise",
+   "company": "OpenAI",
+   "location": "Munich, Germany · Remote",
+   "url": "https://jobs.ashbyhq.com/openai/0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
+   "source": "Ashby · OpenAI",
+   "posted_at": "2026-11-09T13:58:27.834+00:00",
+   "salary": null,
+   "desc": "",
+   "tags": [
+    "Go To Market",
+    "Technical Success"
+   ],
+   "score": 35
+  },
+  {
    "title": "Manager, Forward Deployed Engineering - UAE",
    "company": "OpenAI",
    "location": "Abu Dhabi, UAE · Remote",
@@ -2741,16 +2515,16 @@
    "score": 35
   },
   {
-   "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
-   "company": "LangChain",
-   "location": "New York, NY",
-   "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
-   "source": "Ashby · LangChain",
-   "posted_at": "2026-12-21T22:09:01.447+00:00",
-   "salary": "$180K – $240K • Offers Equity",
+   "title": "Engineering Manager, FDE Agentic Platform",
+   "company": "Cohere",
+   "location": "Canada · Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-12-17T23:25:44.675+00:00",
+   "salary": "$340K – $415K • Offers Equity",
    "desc": "",
    "tags": [
-    "Engineering",
+    "Engineering & Infra",
     "Engineering"
    ],
    "score": 35
@@ -2784,6 +2558,20 @@
    "score": 34
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Tacto",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/tacto/forward-deployed-engineer-munich-481751",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T12:40:20+00:00",
+   "salary": null,
+   "desc": "Your Impact Procurement is over 50% of revenue for industrial companies and their biggest lever for profitability. The hard part isn't the software. Every customer's reality is different: a different ERP, a different data model, decades of undocumented process. Generic platforms stall exactly there, and that's where most enterprise AI value quietly dies. At Tacto, the people who close that gap are Builders who work at the customer edge. You sit inside the customer's environment, build in their production data, and turn what you learn there into product. More than 300 industrial companies alrea",
+   "tags": [
+    "Product & Technology"
+   ],
+   "score": 34
+  },
+  {
    "title": "HN: Hi jbhatab. I am definitely interested in the AI Product Eng",
    "company": "",
    "location": "see post",
@@ -2796,6 +2584,18 @@
    "score": 34
   },
   {
+   "title": "HN: Stealth AI agents startup (Brazil)",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50840520",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-10T16:38:47Z",
+   "salary": null,
+   "desc": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6... We're building a team of AI agents for creators and companies: diagnosing a profile and its niche, predicting which scripts will perform before they're posted, creating and editing content (image, carousel, video, digital twin) through conversation only, and publishing across platforms on autopilot or with an approval step. It should keep improving cycle after cycle. We're choosing our technical co-founder through a",
+   "tags": [],
+   "score": 34
+  },
+  {
    "title": "HN: just applied to the distributed systems and ai agents roles,",
    "company": "",
    "location": "see post",
@@ -2804,6 +2604,18 @@
    "posted_at": "2026-12-03T04:11:38Z",
    "salary": null,
    "desc": "just applied to the distributed systems and ai agents roles, I work at a crm company and think I can provide value would love to chat.",
+   "tags": [],
+   "score": 34
+  },
+  {
+   "title": "Security Data Engineer",
+   "company": "Anthropic",
+   "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
    "tags": [],
    "score": 34
   },
@@ -2867,30 +2679,103 @@
    "score": 33
   },
   {
-   "title": "Senior/Lead AI Engineer - Remote (UK)",
-   "company": "Mimica",
-   "location": "United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-ai-engineer-remote-uk-london-479023",
+   "title": "Forward Deployed Engagement Lead (Netherlands)",
+   "company": "Lyric",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-engagement-lead-netherlands-amsterdam-346974",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T15:40:15+00:00",
+   "posted_at": "2026-12-24T00:40:14+00:00",
    "salary": null,
-   "desc": "What we are building Mimica is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity. Not because companies don’t want to become more efficient, but because they don’t know where to start. Mimica automatically analyzes your team’s work, then generates the AI agents to execute it. Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and upskill te",
+   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
    "tags": [
-    "Engineering"
+    "Customer Success / Professional Services"
+   ],
+   "score": 33
+  },
+  {
+   "title": "Forward Deployed Solution Strategist  (Netherlands)",
+   "company": "Lyric",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-24T00:40:14+00:00",
+   "salary": null,
+   "desc": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet most organizations struggle to leverage supply chain AI at scale. The current SCM technologies are either rigid, limited-scope point solutions or custom solutions built in-house, which demand immense expertise and investment. That is…until now. Enter Lyric : Lyric is an enterprise AI platform built specifically for supply chains, offering th",
+   "tags": [
+    "Customer Success / Professional Services"
+   ],
+   "score": 33
+  },
+  {
+   "title": "Commercial Account Executive",
+   "company": "Zip",
+   "location": "Remote - Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/zip/commercial-account-executive-munich-138799",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T21:40:11+00:00",
+   "salary": null,
+   "desc": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved over $8 billion and processed over $500 billion in spend. Zip’s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health,",
+   "tags": [
+    "Sales"
+   ],
+   "score": 33
+  },
+  {
+   "title": "AI Engineer (f/m/d)",
+   "company": "Sonarsource",
+   "location": "Bochum",
+   "url": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T03:09:34+00:00",
+   "salary": null,
+   "desc": "Position description Help engineers spend less time on repetitive work. You will choose a workflow with a squad, build a small AI-assisted tool and measure whether it saves time without reducing quality. What you will do Automate a recurring engineering task with a clear human review step. Connect models to existing tools and handle failures predictably. Track quality, latency and cost before expanding to another squad. Experience and qualifications Write maintainable software in Python or a comparable language. Evaluate model outputs against real examples and a simple baseline. Build reliable",
+   "tags": [
+    "Code Security"
    ],
    "score": 32
   },
   {
-   "title": "Senior/Lead AI Engineer - Remote (Europe)",
-   "company": "Mimica",
-   "location": "Europe",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-ai-engineer-remote-europe-201858",
+   "title": "Strategic Pursuits Account Executive, DACH",
+   "company": "gitlab",
+   "location": "Remote · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T15:40:15+00:00",
+   "posted_at": "2026-12-25T21:55:30+00:00",
    "salary": null,
-   "desc": "What we are building Mimica is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity. Not because companies don’t want to become more efficient, but because they don’t know where to start. Mimica automatically analyzes your team’s work, then generates the AI agents to execute it. Our software turns everyday work into data-backed decisions, helping companies remove process bottlenecks, automate the right tasks, and upskill te",
+   "desc": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their da",
    "tags": [
-    "Engineering"
+    "EMEA - Enterprise"
+   ],
+   "score": 32
+  },
+  {
+   "title": "Sr Data Platform Engineer",
+   "company": "dataiku",
+   "location": "Remote · Remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T00:55:25+00:00",
+   "salary": null,
+   "desc": "<div class=\"content-intro\"><p><a href=\"https://www.dataiku.com/?utm_source=newswire&amp;utm_medium=press-release&amp;utm_campaign=PlatformforAISuccess\" target=\"_blank\">Dataiku</a> is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku connects the full enterprise AI stack - empowering organizations to r",
+   "tags": [
+    "Enterprise Data & Analytics"
+   ],
+   "score": 32
+  },
+  {
+   "title": "Remote Insurance Enrollment Representative",
+   "company": "AO Central",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/ao-central/jobs/remote-insurance-enrollment-representative?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-26T06:52:51+00:00",
+   "salary": null,
+   "desc": "Remote opportunity for people who want more income potential and a real career track.",
+   "tags": [
+    "Insurance-Enrollment-Specialist",
+    "Insurance-Sales-Representative",
+    "Benefits-Enrollment-Specialist",
+    "Customer-Service"
    ],
    "score": 32
   },
@@ -2955,6 +2840,21 @@
    "score": 32
   },
   {
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T06:52:09+00:00",
+   "salary": null,
+   "desc": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative company that thrives on cre",
+   "tags": [
+    "Technology",
+    "Remote"
+   ],
+   "score": 31
+  },
+  {
    "title": "Full-Stack Engineer - Creative Agents",
    "company": "ElevenLabs",
    "location": "Remote · Remote",
@@ -2966,6 +2866,21 @@
    "tags": [
     "Engineering & Product",
     "Core Experience"
+   ],
+   "score": 31
+  },
+  {
+   "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
+   "company": "LangChain",
+   "location": "New York, NY",
+   "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
+   "source": "Ashby · LangChain",
+   "posted_at": "2026-12-21T22:09:01.447+00:00",
+   "salary": "$180K – $240K • Offers Equity",
+   "desc": "",
+   "tags": [
+    "Engineering",
+    "Engineering"
    ],
    "score": 31
   },
@@ -2982,89 +2897,44 @@
    "score": 31
   },
   {
-   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
-   "company": "Kong",
-   "location": "England, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/kong/forward-deployed-engineer-ai-adoption-acceleration-england-185157",
+   "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
+   "company": "databricks",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-25T00:40:16+00:00",
+   "posted_at": "2026-12-26T06:55:19+00:00",
    "salary": null,
-   "desc": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. About the Role: If you don't think you meet all of the criteria below but are still interested in the job, please apply. Nobody checks every box - we're looking for ",
+   "desc": "<p>CSQ427R397</p> <p>As a Sr Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customer",
    "tags": [
-    "All Cost Center"
+    "Professional Services Operations"
    ],
    "score": 30
   },
   {
-   "title": "Forward Deployed Engineer for Robotics (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
+   "title": "Forward Deployed Engineer, DACH",
+   "company": "Telnyx",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/telnyx/forward-deployed-engineer-dach-munich-17436",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:55:38+00:00",
+   "posted_at": "2026-12-26T03:55:24+00:00",
    "salary": null,
-   "desc": "<div class=\"TranslationField-module__fieldItem___g4pRX\"> <h4 class=\"TokenisedTypography-module__EzGiEkH0__v6-3-8 TranslationField-module__fieldItemName___Q0F_7\">About the role</h4> Agile Robots SE is an innovative company with a clear mission: bringing intelligent robotic solutions to our customers. We combine the latest AI technology with powerful robotic systems, from industrial robot arms and mobile manipulators to humanoids, to solve tasks that classical automation cannot address. At the heart of our offering is a versatile software platform for orchestrating complex robotic systems. It al",
+   "desc": "<div class=\"content-intro\"><p><strong>About Telnyx</strong></p> <p><em><span style=\"font-weight: 400;\">Telnyx is an industry leader that's not just imagining the future of global connectivity—we're building it. From architecting and amplifying the reach of a </span></em><a href=\"https://telnyx.com/our-network\"><em><span style=\"font-weight: 400;\">private, global, multi-cloud IP network</span></em></a><em><span style=\"font-weight: 400;\">, to bringing </span></em><a href=\"https://telnyx.com/resources/about-edge-connectivity\"><em><span style=\"font-weight: 400;\">hyperlocal edge</span></em></a><em><",
    "tags": [
-    "Applied Automation Intelligence"
-   ],
-   "score": 30
-  },
-  {
-   "title": "Forward Deployed Investor, London",
-   "company": "Rogo",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/rogo/forward-deployed-investor-london-291045",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T21:40:09+00:00",
-   "salary": null,
-   "desc": "Why Rogo Our mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them. This is a unique opportunity to join a generational company driving transformation in one of the most important industries in the world. With a rapidly growing, global client base, proven product-market fit, and backing from world-class investors, we are scaling quickly and defining a new category of ente",
-   "tags": [
-    "Advisory"
-   ],
-   "score": 30
-  },
-  {
-   "title": "Forward Deployed Engineer - Switzerland",
-   "company": "Neuralconcept",
-   "location": "Lausanne",
-   "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/forward-deployed-engineer-switzerland-lausanne-303510",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T15:40:22+00:00",
-   "salary": null,
-   "desc": "About the role The mission of Neural Concept's Forward Deployed Engineering team is to help our customers solve their most complex engineering challenges by transforming their design process end to end, from system design to validation, building in every constraint from manufacturing to performance right from the start. We work closely with engineering and design teams in the automotive, aerospace and energy sectors: we understand their challenges and co-develop solutions with them to speed up their product development. Our platform supports our customers' transformation plans. It connects the",
-   "tags": [
-    "Forward Deployed Engineering"
+    "Sales"
    ],
    "score": 30
   },
   {
    "title": "Forward Deployed Engineer",
-   "company": "Bit",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T18:31:36+00:00",
+   "company": "Enode",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/171568-forward-deployed-engineer-22",
+   "source": "Jobicy",
+   "posted_at": "2026-12-25T15:23:11+00:00",
    "salary": null,
-   "desc": "Over jou Jij bent een tech nerd met een hart voor AI en innovatie. De nieuwste papers lees je voor de lol, en je wilt weten hoe je ze vandaag nog laat werken voor een klant. Je programmeert steengoed, maar je krijgt minstens zoveel energie van het gesprek met klanten en het team. Je hebt al wat ervaring op zak, vindt jezelf talentvol en ambitieus, en wilt nog heel veel leren. Tijd voor de volgende stap: meer verantwoordelijkheid, grotere impact en werk aan complexe projecten waar klanten op schaal mee gaan werken. Jouw verantwoordelijkheden Jij bent technisch betrokken bij elk complex traject.",
+   "desc": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re the layer between the home and the grid. Our…",
    "tags": [
-    "Studio"
-   ],
-   "score": 30
-  },
-  {
-   "title": "Data Privacy Compliance Specialist",
-   "company": "DeepHealth",
-   "location": "Remote job · Remote",
-   "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T21:31:53+00:00",
-   "salary": null,
-   "desc": "The Data Privacy Compliance Specialist supports DeepHealth's global data privacy programs, including HIPAA and GDPR. Reporting to the Data Privacy Compliance Lead, this role collaborates across the organization to help ensure personal data is collected, processed, and stored in line with applicable privacy laws and DeepHealth requirements. Essential Duties and Responsibilities Support organizational data privacy efforts and help ensure compliance with applicable local, national, and global privacy laws and regulations. Assist with the Privacy by Design program supporting product development an",
-   "tags": [
-    "Quality",
-    "Regulatory",
-    "and Compliance",
-    "Remote"
+    "Software Engineering"
    ],
    "score": 30
   },
@@ -3169,42 +3039,56 @@
    "score": 29
   },
   {
-   "title": "Staff AI Engineer - Python (x/f/m)",
-   "company": "Doctolib",
-   "location": "Nantes",
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/staff-ai-engineer-python-nantes-125226",
+   "title": "Senior Backend & AI Engineer (Remote)",
+   "company": "Scalera",
+   "location": "Zürich",
+   "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-remote-zurich-252480",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T18:40:10+00:00",
+   "posted_at": "2026-12-25T12:40:22+00:00",
    "salary": null,
-   "desc": "Staff AI Engineer - Python (x/f/m) Set a new pulse for healthcare! We are looking for a Senior or Staff AI Engineer to join our tech team. Your mission will be to build production-grade agentic systems at the heart of Doctolib's AI strategy. You will work in a feature team developing LLM-powered products that improve the daily lives of health professionals and patients, contributing to Doctolib's ambition to reinvent healthcare through AI. Working in the tech team at Doctolib means building innovative products and features to improve the daily lives of care teams and patients. What you'll do Y",
+   "desc": "This role is open only to candidates living in the EU or EEA. We can't consider applications from other locations. If you've built something before, start here The hardest part of a startup usually isn't the code. It's finding customers who really need what you build and getting them to change how they work. At Scalera, that part is done: manufacturers, suppliers and contractors across Switzerland, Austria and Germany already run their tenders through us every day. What we need now are people who can take the next unsolved problem and turn it into a product customers can't do without. If you'v",
    "tags": [
     "Engineering"
    ],
    "score": 28
   },
   {
-   "title": "AI Engineer [M/F/D]",
-   "company": "SMAROBIX",
-   "location": "Dresden",
-   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/ai-engineer-dresden-152417",
+   "title": "Senior Backend & AI Engineer",
+   "company": "Scalera",
+   "location": "Zürich",
+   "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-zurich-155628",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-23T23:30:31+00:00",
+   "posted_at": "2026-12-25T12:40:22+00:00",
    "salary": null,
-   "desc": "About SMAROBIX AI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits. At SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software. We are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and v",
+   "desc": "If you've built something before, start here The hardest part of a startup usually isn't the code. It's finding customers who really need what you build and getting them to change how they work. At Scalera, that part is done: manufacturers, suppliers and contractors across Switzerland, Austria and Germany already run their tenders through us every day. What we need now are people who can take the next unsolved problem and turn it into a product customers can't do without. If you've founded a company (whether it worked out or not), been the first engineer somewhere, or built something people pa",
    "tags": [
-    "Data Scientist"
+    "Engineering"
    ],
    "score": 28
   },
   {
-   "title": "Sr. AI Engineer",
-   "company": "6sense",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/170950-sr-ai-engineer",
-   "source": "Jobicy",
-   "posted_at": "2026-12-23T20:41:37+00:00",
+   "title": "Senior Backend Engineer",
+   "company": "Nebius",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-backend-engineer-25483",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:33+00:00",
    "salary": null,
-   "desc": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay…",
+   "desc": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headq",
+   "tags": [
+    "Backend"
+   ],
+   "score": 28
+  },
+  {
+   "title": "AI Engineer",
+   "company": "ShopFully",
+   "location": "Italy,  Spain",
+   "url": "https://jobicy.com/jobs/171566-ai-engineer-9",
+   "source": "Jobicy",
+   "posted_at": "2026-12-25T15:23:08+00:00",
+   "salary": null,
+   "desc": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging customers from online research to in-store purchases.…",
    "tags": [
     "Software Engineering"
    ],
@@ -3226,42 +3110,46 @@
    "score": 28
   },
   {
-   "title": "Product Manager, Agentic Observability",
-   "company": "Vercel",
-   "location": "Hybrid - New York City",
-   "url": "https://job-boards.greenhouse.io/vercel/jobs/6147956004",
-   "source": "Greenhouse · Vercel",
-   "posted_at": "2026-12-21T12:39:05-05:00",
+   "title": "Product Designer",
+   "company": "360Learning",
+   "location": "Paris, Remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T03:09:27+00:00",
    "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 28
+   "desc": "As a Product Designer at 360Learning, you will work embedded in a product squad while being a full member of the Product Design team under the governance of the Head of Product Design. You will join the e-Learning Experience (ELXP) squad, whose mission is to Empower any user to create high-quality and interactive content effortlessly, with AI support. In this role, you will collaborate daily with Product Managers and Engineers to solve complex product problems end-to-end. You will translate product vision, user insights, and technical constraints into intuitive, scalable, and consistent experi",
+   "tags": [
+    "Design"
+   ],
+   "score": 27
   },
   {
-   "title": "IT & Security Lead",
-   "company": "OpsMill",
-   "location": "Remote",
-   "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
-   "source": "RemoteOK",
-   "posted_at": "2026-12-23T16:00:22+00:00",
+   "title": "DevOps Engineer W/M (remote) 🇪🇺",
+   "company": "Pennylane SAS",
+   "location": "Remote · Remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T21:40:12+00:00",
    "salary": null,
-   "desc": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and ",
+   "desc": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? Then Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to as",
    "tags": [
-    "infosec",
-    "design",
-    "saas",
-    "education",
-    "technical",
-    "customer support",
-    "dev",
-    "exec",
-    "finance",
-    "cloud",
-    "admin",
-    "ops",
-    "engineer",
-    "part time",
-    "digital nomad"
+    "Tech"
+   ],
+   "score": 27
+  },
+  {
+   "title": "AI Solution Architect (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:31:28+00:00",
+   "salary": null,
+   "desc": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebunge",
+   "tags": [
+    "Customer Cluster Environment",
+    "Transportation & Energy",
+    "Remote"
    ],
    "score": 27
   },
@@ -3295,106 +3183,105 @@
    "score": 27
   },
   {
-   "title": "People Lead",
-   "company": "Nebuly",
-   "location": "Remote · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
+   "title": "Staff Software Engineer (Agentic Search) - Index",
+   "company": "Nebius",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/staff-software-engineer-agentic-search-index-london-54645",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T12:40:14+00:00",
+   "posted_at": "2026-12-25T15:55:33+00:00",
    "salary": null,
-   "desc": "Location: Remote, Europe Type: Full-time Level: Mid-Senior Reporting to: CEO About Nebuly Every large company is investing in AI agents. Ask what that money has returned, and most can’t tell you. Nebuly is the ROI platform for AI agents. We show companies which agents create business value, which ones waste budget, and where to invest next. Global enterprises like Vodafone already work with us, and we just closed a $21M Series A to grow across Europe and the US. The bar We want Nebuly to be the place where the strongest people in enterprise AI come to do their best work. The bar is extremely h",
+   "desc": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headq",
    "tags": [
-    "People"
+    "Agentic Search"
    ],
    "score": 27
   },
   {
-   "title": "Platform / DevOps / SRE Engineer",
-   "company": "European Dynamics",
-   "location": "Paris, France · Remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+   "title": "Customer Success Team Lead (German-speaking)",
+   "company": "Secfix",
+   "location": "Remote - Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/secfix/customer-success-team-lead-german-speaking-berlin-365133",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T17:20:04+00:00",
+   "posted_at": "2026-12-25T12:40:21+00:00",
    "salary": null,
-   "desc": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks Provide ongoing engineering and operational support for Microsoft Azure and Databricks environments; Administer and maintain Databricks workspaces, compute resources, and platform configurations; Maintain and support CI/CD pipelines and Git-based development ",
+   "desc": "Remote within EU time zones · Fluent German and English required At Secfix, we're at the forefront of automating security compliance in Europe. We help companies get and stay ISO 27001, GDPR, TISAX, and SOC 2 fast and easy and reduce hundreds of hours of manual work. Secfix is run by a 100% remote team with the exception of our DACH sales team, which is based in Munich. We're a high-performing team looking for passionate, execution-focused, owners to help us automate security and compliance for modern companies and become the European compliance automation leader. We've raised our $12M Series ",
    "tags": [
-    "Computer Software",
-    "PRD",
+    "Customer Success"
+   ],
+   "score": 27
+  },
+  {
+   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T06:52:07+00:00",
+   "salary": null,
+   "desc": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Healthcare. DEINE MISSION Für den Ausbau unserer Healthcare-Aktivitäten suchen wir eine erfahrene Persönlichkeit mit tiefem Verständnis der gesetzlichen Krankenv",
+   "tags": [
+    "Customer Cluster Healthcare",
     "Remote"
    ],
    "score": 27
   },
   {
-   "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-   "company": "Fioneer",
-   "location": "Germany · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+   "title": "Senior IT Recruiter (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:20:14+00:00",
+   "posted_at": "2026-12-26T06:52:07+00:00",
    "salary": null,
-   "desc": "Innovation is and will always be the core of SAP Fioneer, and it is the promise of why we were spun out of SAP: agility, innovation, and delivery. SAP Fioneer builds on a heritage of outstanding technology and a deep understanding of corporate and consumer demands. At the heart of it all it is simple: We bring financial services to the next level with innovative software solutions and platforms. We are helping companies in the financial services industry to achieve speed, scalability, and cost-efficiency through digital business innovation, cloud technology, and solutions that cover banking an",
+   "desc": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Recruiting. DEINE MISSION Als Senior IT Recruiter (m/w/d) bringst du die besten IT-Freelancer und externen Partner in unsere Projekte. Du verhandelst auf Augenhöhe u",
    "tags": [
-    "Information Technology and Services",
-    "Banking",
+    "Core Cluster Recruiting",
     "Remote"
    ],
    "score": 27
   },
   {
-   "title": "Full Stack Developer - Java & React (f/m/d)",
-   "company": "ecosio",
-   "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:55:26+00:00",
-   "salary": null,
-   "desc": "<div> <h2 class=\"title\">Company Description</h2> </div> <div class=\"wysiwyg\"> <p>ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).<br><br>Our brand slogan is&nbsp;<em data-stringify-type=\"italic\">Connections That Work</em> as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals fro",
-   "tags": [
-    "Web App Development"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Incident Response Lead",
-   "company": "Artemis",
+   "title": "Account Executive, Commercial - Public Accounts",
+   "company": "veeamsoftware",
    "location": "Remote · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-incident-response-lead-139514",
+   "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:11+00:00",
+   "posted_at": "2026-12-26T03:55:19+00:00",
    "salary": null,
-   "desc": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market. It builds a live model of each customer's environment and uses AI agents to detect, investigate, hunt, and respond to threats at machine speed. One year after our founding, Artemis is one of the fastest-growing cybersecurity companies of all time. Our customers include multiple Fortune 500 companies, Global 2000 enterprises, and AI innovators like Cursor. We have rai",
+   "desc": "<div class=\"content-intro\"><div class=\"elementToProof\"> <p>Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep their businesses running. Join us as we go fear",
    "tags": [
-    "Security"
+    "Field Sales",
+    "Central 1000030"
    ],
    "score": 27
   },
   {
-   "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
-   "company": "SPREAD GmbH",
-   "location": "Berlin · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
+   "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-265826",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-23T23:30:31+00:00",
+   "posted_at": "2026-12-25T15:31:30+00:00",
    "salary": null,
-   "desc": "Kurzbeschreibung Als Senior Solutions Consultant/Value Engineer bist du die entscheidende Schnittstelle zwischen Kundenbedarf, Lösungsstrategie und Plattformkompetenz. Du arbeitest mit Kunden aus der Verteidigungsindustrie, dem Automotive-Bereich und weiteren Branchen mit komplexen, technischen Produkten. Diese Rolle geht weit über klassisches Presales hinaus: Value Engineers bei SPREAD führen den gesamten Value-Prozess eigenverantwortlich, von der ersten Discovery bis zur Wertmessung in der Delivery. Der Anspruch ist hoch, der Impact ist direkt. Was diese Rolle besonders macht: Neben strategi",
+   "desc": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing perfo",
    "tags": [
-    "Remote",
-    "Consulting",
-    "Engineering"
+    "Sales",
+    "Remote"
    ],
    "score": 27
   },
   {
-   "title": "Social Lead",
-   "company": "Rillet",
-   "location": "Remote · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-social-lead-330062",
+   "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-275978",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T09:40:24+00:00",
+   "posted_at": "2026-12-25T15:31:30+00:00",
    "salary": null,
-   "desc": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. More than 700 companies run on Rillet, including Mercor, Scribe, and Function Health, and we partner with leading accounting firms including EY and KPMG. We’re building in one of the largest softw",
+   "desc": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. If you're pas",
    "tags": [
-    "GTM"
+    "Sales",
+    "Remote"
    ],
    "score": 27
   },
@@ -3410,274 +3297,6 @@
    "tags": [
     "AI Training",
     "Remote"
-   ],
-   "score": 27
-  },
-  {
-   "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-   "company": "Cloudfactory",
-   "location": "France · Remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T20:20:19+00:00",
-   "salary": null,
-   "desc": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world business value at scale. More than just a workplace, we're a global community founded on strong relationships and the belief that meaningful work transforms lives. Our commitment to earning, learning, and serving fuels everything we do, as we strive to connect one million people to meaningful work and bui",
-   "tags": [
-    "Information Technology and Services",
-    "Operations",
-    "Remote"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Lead KYB/KYC Escalation Officer (Lod2)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/lead-kyb-kyc-escalation-officer-lod2-paris-300902",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to assist in making the best decisions for their business. Abo",
-   "tags": [
-    "Financial Services"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-paris-5998",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Grand Est)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Limousin / Dordogne / Lot-et-Garonne)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "Expert Support Technique et Comptable (Télétravail complet possible - Charente / Charente-Maritime / Deux-Sèvres)",
-   "company": "Pennylane SAS",
-   "location": "All France (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:40:15+00:00",
-   "salary": null,
-   "desc": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Support Technique et Comptable ! Pennylane t'offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, ton expertise contribuera directement à aider les entrepreneurs à reprendre le contrôle de leurs finances. Découvre un lieu où tes compétences seront valorisées et où tu pourras façonner l'avenir de la gestion financ",
-   "tags": [
-    "Customer Success"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Turkey)",
-   "company": "EverAI",
-   "location": "Türkiye",
-   "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:44:03+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Serbia)",
-   "company": "EverAI",
-   "location": "Serbia",
-   "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:43:26+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Ireland)",
-   "company": "EverAI",
-   "location": "Ireland",
-   "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:43:21+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Czech Republic)",
-   "company": "EverAI",
-   "location": "Czechia",
-   "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:42:40+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Romania)",
-   "company": "EverAI",
-   "location": "Romania",
-   "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:42:33+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Greece)",
-   "company": "EverAI",
-   "location": "Greece",
-   "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:41:34+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 27
-  },
-  {
-   "title": "LLM Engineer — Post-Training (Remote - Ukraine)",
-   "company": "EverAI",
-   "location": "Ukraine",
-   "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
-   "source": "Jobicy",
-   "posted_at": "2026-12-21T10:40:35+00:00",
-   "salary": null,
-   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
-   "tags": [
-    "Software Engineering"
    ],
    "score": 27
   },
@@ -3735,6 +3354,21 @@
    "tags": [
     "Modeling",
     "Agents"
+   ],
+   "score": 27
+  },
+  {
+   "title": "Staff Software Engineer, Agentic Analytics",
+   "company": "Cohere",
+   "location": "United States · Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-11-09T18:42:43.613+00:00",
+   "salary": "$250K – $325K • Offers Equity • Multiple Ranges",
+   "desc": "",
+   "tags": [
+    "Data & Analytics ",
+    "Data Analytics & Insights "
    ],
    "score": 27
   },
@@ -3829,16 +3463,32 @@
    "score": 27
   },
   {
-   "title": "Forward Deployed Engineer II (Remote, US)",
-   "company": "Sayari",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/163168-forward-deployed-engineer-ii-remote-us",
-   "source": "Jobicy",
-   "posted_at": "2026-12-19T02:50:13+00:00",
+   "title": "Manager, Forward Deployed Engineering",
+   "company": "anthropic",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T21:55:28+00:00",
    "salary": null,
-   "desc": "About Sayari: Sayari is the judgment infrastructure for trustworthy AI in economic security and commercial risk. The Sayari Commercial World Model resolves 11.7B+ primary-source records from 250+ jurisdictions forming the ground truth of global commerce. A Judgment Ontology, encoding over a decade of investigative tradecraft, and Superconductor, an agentic orchestration platform, deliver AI that reasons…",
+   "desc": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Anthropic is building the team to help the world's most ambitious organizations adopt Claude in ways that are transformative, safe, and lasting. Our Forw",
    "tags": [
-    "Software Engineering"
+    "Applied AI"
+   ],
+   "score": 26
+  },
+  {
+   "title": "Remote Family Coverage Specialist",
+   "company": "AO Central",
+   "location": "Canada",
+   "url": "https://himalayas.app/companies/ao-central/jobs/remote-family-coverage-specialist-707935608?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-26T06:57:13+00:00",
+   "salary": null,
+   "desc": "Do you want a remote day spent helping families understand benefits — not chasing strangers on the phone?",
+   "tags": [
+    "Family-Coverage-Specialist",
+    "Benefits-Advisor",
+    "Customer-Service"
    ],
    "score": 26
   },
@@ -3856,6 +3506,51 @@
     "Agent Strategy"
    ],
    "score": 26
+  },
+  {
+   "title": "Principal Data Engineer - AWS",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-data-engineer-aws-86982",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<h1>Principal Data Engineer – AWS</h1> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p>Build resilient AWS data platforms that turn complex financial services data into trusted, actionable insight.</p> <h2>The Role</h2> <p>We're looking for a Principal Data Engineer with AWS expertise to join our growing team of engineering experts delivering next-generation transformation for Tier 1 financial services clients.</p> <p>You'll play a pivotal role in designing, building and deploying cloud-based",
+   "tags": [
+    "Tech & Engineering"
+   ],
+   "score": 25
+  },
+  {
+   "title": "Forward Deployed Engineer - Switzerland",
+   "company": "Neuralconcept",
+   "location": "Lausanne",
+   "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/forward-deployed-engineer-switzerland-lausanne-303510",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-23T15:40:22+00:00",
+   "salary": null,
+   "desc": "About the role The mission of Neural Concept's Forward Deployed Engineering team is to help our customers solve their most complex engineering challenges by transforming their design process end to end, from system design to validation, building in every constraint from manufacturing to performance right from the start. We work closely with engineering and design teams in the automotive, aerospace and energy sectors: we understand their challenges and co-develop solutions with them to speed up their product development. Our platform supports our customers' transformation plans. It connects the",
+   "tags": [
+    "Forward Deployed Engineering"
+   ],
+   "score": 25
+  },
+  {
+   "title": "Data Privacy Compliance Specialist",
+   "company": "DeepHealth",
+   "location": "Remote job · Remote",
+   "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-23T21:31:53+00:00",
+   "salary": null,
+   "desc": "The Data Privacy Compliance Specialist supports DeepHealth's global data privacy programs, including HIPAA and GDPR. Reporting to the Data Privacy Compliance Lead, this role collaborates across the organization to help ensure personal data is collected, processed, and stored in line with applicable privacy laws and DeepHealth requirements. Essential Duties and Responsibilities Support organizational data privacy efforts and help ensure compliance with applicable local, national, and global privacy laws and regulations. Assist with the Privacy by Design program supporting product development an",
+   "tags": [
+    "Quality",
+    "Regulatory",
+    "and Compliance",
+    "Remote"
+   ],
+   "score": 25
   },
   {
    "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
@@ -3915,120 +3610,12 @@
    "score": 25
   },
   {
-   "title": "AI Forward Deployed Engineer (AI FDE - All levels)",
-   "company": "Databricks",
-   "location": "London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:33:39-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "AI Forward Deployed Engineer - France",
-   "company": "Databricks",
-   "location": "Paris, France",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:35:29-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Germany",
-   "company": "Databricks",
-   "location": "Munich, Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:35:29-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Netherlands",
-   "company": "Databricks",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:35:29-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Sweden",
-   "company": "Databricks",
-   "location": "Stockholm, Sweden",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:35:29-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
    "title": "Forward Deployed Engineer (FDE) - Public Sector",
    "company": "Databricks",
    "location": "United States",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002",
    "source": "Greenhouse · Databricks",
    "posted_at": "2026-12-22T19:18:39-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "Forward Deployed Engineer- Montreal, CA",
-   "company": "Databricks",
-   "location": "Montréal, Canada",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:50:38-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "Forward Deployed Engineer- Toronto, CA",
-   "company": "Databricks",
-   "location": "Toronto, Canada",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:50:34-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "Senior Forward Deployed Engineer",
-   "company": "Databricks",
-   "location": "London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:33:47-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 25
-  },
-  {
-   "title": "Senior Forward Deployed Engineer (Full Stack Engineer)",
-   "company": "Databricks",
-   "location": "London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8916552002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:30:12-05:00",
    "salary": null,
    "desc": "",
    "tags": [],
@@ -4086,30 +3673,16 @@
    "score": 25
   },
   {
-   "title": "Senior Agent Platform Engineer (f/m/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-agent-platform-engineer-parsdorf-bavaria-253324",
+   "title": "Agent de sécurité et sûreté",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/agent-de-securite-et-surete-paris-81533",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:55:38+00:00",
+   "posted_at": "2026-12-26T00:40:16+00:00",
    "salary": null,
-   "desc": "<p><strong>Mission Brief&nbsp;</strong></p> <p><span class=\"EOP Selected SCXW91886055 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:70,&quot;335559740&quot;:220}\"><span class=\"TextRun SCXW107977271 BCX0\" lang=\"EN-GB\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW107977271 BCX0\">Own the platform that lets AI agents do real work across Isar Aerospace: ship software, operate business tools and connect safely to engineering systems. You will turn a fast-changing tool landscape into a reliable internal product, working with software, hardware, production, IT, Security a",
+   "desc": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries and defense institutions, and our systems are regularly deployed during live exercises and operational demonstrations across Europe, the Middle East, and Asia. Founded in 2024, we have grown to 160 people, raised over $60M, and increased revenue 40× this year. We are now entering a new phase of international expansion, industrial scaling, fundraising, and product development. Dét",
    "tags": [
-    "AI & Data Transformation"
-   ],
-   "score": 24
-  },
-  {
-   "title": "Senior Agentic Platform Engineer (m/f/d)",
-   "company": "Codesphere",
-   "location": "Karlsruhe",
-   "url": "https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:10+00:00",
-   "salary": null,
-   "desc": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated by a series of multi-million European government tenders. Since our founding in Karlsruhe in 2020, we’ve expanded into an international team of 60+ experts. Based in Karlsruhe and Munich and backed by top-tier investors, we are chasing a bold vision. We’re scaling fast and would love for you to join us and grow alongside us 🚀 What you'll ",
-   "tags": [
-    "Product & Engineering"
+    "Strategy & Operations"
    ],
    "score": 24
   },
@@ -4128,52 +3701,110 @@
    "score": 24
   },
   {
-   "title": "DevOps / AgentOps Engineer, GTM Systems",
-   "company": "Anthropic",
-   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-23T18:20:40-05:00",
+   "title": "Product Manager, Agentic Observability",
+   "company": "Vercel",
+   "location": "Hybrid - New York City",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/6147956004",
+   "source": "Greenhouse · Vercel",
+   "posted_at": "2026-12-21T12:39:05-05:00",
    "salary": null,
    "desc": "",
    "tags": [],
    "score": 24
   },
   {
-   "title": "Staff+ Software Engineer, Safeguards Evals",
-   "company": "Anthropic",
-   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-23T17:35:19-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 24
-  },
-  {
-   "title": "Senior AI Engineer - Talent",
-   "company": "TRM Labs",
-   "location": "Brazil,  USA",
-   "url": "https://jobicy.com/jobs/170403-senior-ai-engineer-talent",
+   "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+   "company": "EverAI",
+   "location": "Türkiye",
+   "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
    "source": "Jobicy",
-   "posted_at": "2026-12-22T08:04:36+00:00",
+   "posted_at": "2026-12-21T10:44:03+00:00",
    "salary": null,
-   "desc": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The…",
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
    "tags": [
     "Software Engineering"
    ],
    "score": 23
   },
   {
-   "title": "Applied AI Engineer",
-   "company": "Future PLC",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
+   "title": "LLM Engineer — Post-Training (Remote - Serbia)",
+   "company": "EverAI",
+   "location": "Serbia",
+   "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
    "source": "Jobicy",
-   "posted_at": "2026-12-22T02:36:58+00:00",
+   "posted_at": "2026-12-21T10:43:26+00:00",
    "salary": null,
-   "desc": "About Us: Future is building a personalized guidance system for lifelong health. We help people understand what to do next for their body, goals, and stage of life — then support them in turning those decisions into sustained behavior change. By combining AI, human expertise, personal health data, and accountability, Future helps members improve performance…",
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 23
+  },
+  {
+   "title": "LLM Engineer — Post-Training (Remote - Ireland)",
+   "company": "EverAI",
+   "location": "Ireland",
+   "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
+   "source": "Jobicy",
+   "posted_at": "2026-12-21T10:43:21+00:00",
+   "salary": null,
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 23
+  },
+  {
+   "title": "LLM Engineer — Post-Training (Remote - Czech Republic)",
+   "company": "EverAI",
+   "location": "Czechia",
+   "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
+   "source": "Jobicy",
+   "posted_at": "2026-12-21T10:42:40+00:00",
+   "salary": null,
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 23
+  },
+  {
+   "title": "LLM Engineer — Post-Training (Remote - Romania)",
+   "company": "EverAI",
+   "location": "Romania",
+   "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
+   "source": "Jobicy",
+   "posted_at": "2026-12-21T10:42:33+00:00",
+   "salary": null,
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 23
+  },
+  {
+   "title": "LLM Engineer — Post-Training (Remote - Greece)",
+   "company": "EverAI",
+   "location": "Greece",
+   "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
+   "source": "Jobicy",
+   "posted_at": "2026-12-21T10:41:34+00:00",
+   "salary": null,
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 23
+  },
+  {
+   "title": "LLM Engineer — Post-Training (Remote - Ukraine)",
+   "company": "EverAI",
+   "location": "Ukraine",
+   "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
+   "source": "Jobicy",
+   "posted_at": "2026-12-21T10:40:35+00:00",
+   "salary": null,
+   "desc": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and…",
    "tags": [
     "Software Engineering"
    ],
@@ -4282,31 +3913,58 @@
    "score": 23
   },
   {
-   "title": "AI Solutions Architect",
-   "company": "Jobgether",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-solutions-architect-germany-51450",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24T03:27:10+00:00",
+   "title": "IT & Security Lead",
+   "company": "OpsMill",
+   "location": "Remote",
+   "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+   "source": "RemoteOK",
+   "posted_at": "2026-12-23T16:00:22+00:00",
    "salary": null,
-   "desc": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Solutions Architect based in Germany. The AI Solutions Architect will design and guide the implementation of enterprise-grade AI solutions that address complex business needs and support digital transformation. In this role, you will translate business requirements into secure, scalable, and compliant architectures, covering generative AI and agent-based applications. You will work closely with agile teams, providing technical direction from early prototypes thr",
+   "desc": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and ",
    "tags": [
-    "IT"
+    "infosec",
+    "design",
+    "saas",
+    "education",
+    "technical",
+    "customer support",
+    "dev",
+    "exec",
+    "finance",
+    "cloud",
+    "admin",
+    "ops",
+    "engineer",
+    "part time",
+    "digital nomad"
    ],
    "score": 22
   },
   {
-   "title": "Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)",
-   "company": "SkelTech  GmbH",
-   "location": "Frechen",
-   "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
+   "title": "Principal Azure Data Engineer (Databricks)",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-azure-data-engineer-databricks-80652",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T12:00:53+00:00",
+   "posted_at": "2026-12-25T15:55:24+00:00",
    "salary": null,
-   "desc": "Bei uns verbindest du dein Studium an der FOM Hochschule mit praktischer Erfahrung im Data Engineering. Du arbeitest mit modernen Daten- und Cloud-Technologien, wirkst an realen Kundenprojekten mit und lernst, wie leistungsfähige Daten- und Softwarelösungen entstehen. Aufgaben Du steigst mit Python, SQL und Databricks in das Data Engineering ein. Du lernst den Umgang mit großen Datenmengen, Datenpipelines und Cloud-Plattformen wie Azure, AWS und Google Cloud kennen. Du erhältst Einblicke in die Softwareentwicklung und lernst, Anwendungen strukturiert aufzubauen und wartbaren Code zu schreiben.",
+   "desc": "<h1>Principal Azure Data Engineer (Databricks)</h1> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p><strong>Build enterprise-grade Azure and Databricks data platforms that transform how financial services organisations manage and use data.</strong></p> <h2>The Role</h2> <p>As a Principal Azure Data Engineer (Databricks) at Capco, you'll architect and lead the delivery of enterprise-grade data solutions using the Databricks platform within the Azure ecosystem.</p> <p>You'll drive the design an",
    "tags": [
-    "Data Processing",
-    "Data Engineer"
+    "Tech & Engineering"
+   ],
+   "score": 22
+  },
+  {
+   "title": "Senior Solutions Engineer, Enterprise",
+   "company": "Tailscale",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/171704-senior-solutions-engineer-enterprise",
+   "source": "Jobicy",
+   "posted_at": "2026-12-26T02:21:50+00:00",
+   "salary": null,
+   "desc": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe…",
+   "tags": [
+    "Sales"
    ],
    "score": 22
   },
@@ -4408,46 +4066,6 @@
    "score": 21
   },
   {
-   "title": "Forward Deployed Engineer",
-   "company": "Twilio",
-   "location": "Japan",
-   "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
-   "source": "Jobicy",
-   "posted_at": "2026-12-18T17:42:26+00:00",
-   "salary": null,
-   "desc": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 21
-  },
-  {
-   "title": "Forward Deployed Product Designer",
-   "company": "Banyan Software",
-   "location": "Belgium,  Germany,  Netherlands,  UK,  USA",
-   "url": "https://jobicy.com/jobs/169764-forward-deployed-product-designer",
-   "source": "Jobicy",
-   "posted_at": "2026-12-18T12:24:49+00:00",
-   "salary": null,
-   "desc": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping portfolio companies modernize through shared AI expertise and operational discipline. Founded in 2016, Banyan operates more…",
-   "tags": [
-    "Web, UI & UX Design"
-   ],
-   "score": 21
-  },
-  {
-   "title": "HN: Alternative Funding Group (AFG)",
-   "company": "",
-   "location": "see post",
-   "url": "https://news.ycombinator.com/item?id=50838670",
-   "source": "HN Who's Hiring",
-   "posted_at": "2026-12-10T14:28:05Z",
-   "salary": null,
-   "desc": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with gua",
-   "tags": [],
-   "score": 21
-  },
-  {
    "title": "Manager, Applied AI Engineering (Digital Natives)",
    "company": "OpenAI",
    "location": "San Francisco · Remote",
@@ -4523,6 +4141,66 @@
    "score": 21
   },
   {
+   "title": "AI Forward Deployed Engineer (AI FDE - All levels)",
+   "company": "Databricks",
+   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:33:39-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "AI Forward Deployed Engineer - France",
+   "company": "Databricks",
+   "location": "Paris, France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:35:29-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "AI Forward Deployed Engineer - Germany",
+   "company": "Databricks",
+   "location": "Munich, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:35:29-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "AI Forward Deployed Engineer - Netherlands",
+   "company": "Databricks",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:35:29-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "AI Forward Deployed Engineer - Sweden",
+   "company": "Databricks",
+   "location": "Stockholm, Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:35:29-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
    "title": "Forward Deployed Engineer - Emerging Enterprise & DNB",
    "company": "Databricks",
    "location": "London, United Kingdom",
@@ -4571,36 +4249,60 @@
    "score": 21
   },
   {
+   "title": "Forward Deployed Engineer- Montreal, CA",
+   "company": "Databricks",
+   "location": "Montréal, Canada",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:50:38-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "Forward Deployed Engineer- Toronto, CA",
+   "company": "Databricks",
+   "location": "Toronto, Canada",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:50:34-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Databricks",
+   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:33:47-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
+   "title": "Senior Forward Deployed Engineer (Full Stack Engineer)",
+   "company": "Databricks",
+   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8916552002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-21T04:30:12-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 21
+  },
+  {
    "title": "Sr. Forward Deployed Engineer",
    "company": "Databricks",
    "location": "Western Australia, Australia",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002",
    "source": "Greenhouse · Databricks",
    "posted_at": "2026-12-21T03:51:18-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 21
-  },
-  {
-   "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
-   "company": "Databricks",
-   "location": "Belgrade, Serbia; Munich, Germany; Zürich, Switzerland",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-21T04:06:57-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 21
-  },
-  {
-   "title": "Sr. Forward Deployed Engineer (Industries)",
-   "company": "Databricks",
-   "location": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
-   "source": "Greenhouse · Databricks",
-   "posted_at": "2026-12-17T17:04:22-05:00",
    "salary": null,
    "desc": "",
    "tags": [],
@@ -4694,6 +4396,21 @@
    "score": 21
   },
   {
+   "title": "Solutions Engineer (Central Region)",
+   "company": "Braintrust",
+   "location": "Austin · Remote",
+   "url": "https://jobs.ashbyhq.com/Braintrust/0a099dbd-0972-426c-ba10-fc280135de43",
+   "source": "Ashby · Braintrust",
+   "posted_at": "2026-11-09T23:31:26.594+00:00",
+   "salary": null,
+   "desc": "",
+   "tags": [
+    "GTM",
+    "Solutions Engineers"
+   ],
+   "score": 21
+  },
+  {
    "title": "Solutions Engineer (East Region)",
    "company": "Braintrust",
    "location": "New York City · Remote",
@@ -4736,30 +4453,16 @@
    "score": 21
   },
   {
-   "title": "Senior Data Engineer",
-   "company": "Accurx",
-   "location": "London (Shoreditch)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/accurx/senior-data-engineer-london-12139",
+   "title": "Senior Software Engineer",
+   "company": "Redwoodsoftware",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/senior-software-engineer-281146",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-25T06:40:11+00:00",
+   "posted_at": "2026-12-26T06:55:22+00:00",
    "salary": null,
-   "desc": "💬 Accurx is where conversations happen with and about patients. For decades, the NHS has struggled with fragmented systems that make simple tasks feel impossible. We’re changing that by building a single, system-wide platform that connects everyone through communication. What started as a way for GPs to text a patient has now evolved into an all-in-one digital toolkit used by 98% of GP practices. Our platform now powers Total Triage to manage patient demand, and Self-Book, which lets patients schedule their own appointments in seconds. We’ve automated routine care with Patient Questionnaires f",
+   "desc": "<p><strong><em>OUR MISSION</em></strong><strong><em><br></em></strong><strong>At Redwood, we empower our customers with lights-out automation for their mission-critical business processes with industry leading products and platforms developed through an AI-Driven Software Development Life Cycle.</strong><strong><br></strong><strong><br></strong><strong><em>ABOUT US</em></strong><strong><br></strong>Redwood Software is the leading orchestration platform for the autonomous enterprise, driving business transformation at the lowest total cost of ownership. Redwood empowers organizations to intelli",
    "tags": [
-    "Product & Technology"
-   ],
-   "score": 20
-  },
-  {
-   "title": "Senior Data Engineer - Analyse und Support",
-   "company": "QuBit Consulting & Solutions AG",
-   "location": "Bern, Bern, Schweiz",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/senior-data-engineer-analyse-und-support-bern-22803",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T09:31:28+00:00",
-   "salary": null,
-   "desc": "Was kostet die Fahrt von A nach B, und durch welche Zonen führt sie? Was am Schalter und in der App simpel aussieht, ist im Hintergrund ein hochkomplexes Geflecht aus Netz- und Tarifdaten. Es lebt auf einer zentralen Vertriebsplattform des Schweizer öffentlichen Verkehrs mit täglich Millionen von Anfragen. Für diese Plattform suchen wir einen erfahrenen Data Engineer, der Fachlichkeit und Technik zusammenbringt. Du pflegst Netzdaten und Tarifierungsgrundlagen, analysierst knifflige Fälle im 3rd-Level-Support und simulierst Preisänderungen, bevor sie live gehen. Und wo ein Werkzeug fehlt, baust",
-   "tags": [
-    "Business & IT-Consulting"
+    "Engineering"
    ],
    "score": 20
   },
@@ -4776,16 +4479,44 @@
    "score": 20
   },
   {
-   "title": "Senior FP&A Analyst",
-   "company": "Fanvue.com",
-   "location": "Hybrid (London)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanvuecom/senior-fpa-analyst-london-50512",
+   "title": "Senior Delivery Engineer",
+   "company": "hyperexponential",
+   "location": "London (hybrid)",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-delivery-engineer-london-101891",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T21:40:10+00:00",
+   "posted_at": "2026-12-25T18:40:12+00:00",
    "salary": null,
-   "desc": "💰 Up to £95k depending on experience 📍 Salary based on London. Hybrid, with flexible hours. Fanvue is one of the fastest-growing creator monetisation platforms globally. We're an AI-powered, creator-first platform helping creators connect, engage, and earn directly from their audiences at scale. Following our recent Series A, Fanvue has surpassed $200m+ in annual recurring revenue, with triple-digit year-on-year growth, supporting hundreds of thousands of creators and millions of fans worldwide. Close, audit, tax and payments operations are already covered by the finance team. What has not bee",
+   "desc": "About hyperexponential (hx) At hyperexponential, we’re building the AI-powered platform that enables the world’s most critical decisions in a $7 trillion industry - which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch into space, autonomous vehicles make it to market, or communities recover after major storms. Until now, insurers have been making billion-dollar decisions using outdated tools. We’re changing that. Our platform brings together data, AI, and human expertise to give insurers the fastest path from su",
    "tags": [
-    "Finance"
+    "Revenue"
+   ],
+   "score": 19
+  },
+  {
+   "title": "Senior AI Engineer - Talent",
+   "company": "TRM Labs",
+   "location": "Brazil,  USA",
+   "url": "https://jobicy.com/jobs/170403-senior-ai-engineer-talent",
+   "source": "Jobicy",
+   "posted_at": "2026-12-22T08:04:36+00:00",
+   "salary": null,
+   "desc": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The…",
+   "tags": [
+    "Software Engineering"
+   ],
+   "score": 19
+  },
+  {
+   "title": "Applied AI Engineer",
+   "company": "Future PLC",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
+   "source": "Jobicy",
+   "posted_at": "2026-12-22T02:36:58+00:00",
+   "salary": null,
+   "desc": "About Us: Future is building a personalized guidance system for lifelong health. We help people understand what to do next for their body, goals, and stage of life — then support them in turning those decisions into sustained behavior change. By combining AI, human expertise, personal health data, and accountability, Future helps members improve performance…",
+   "tags": [
+    "Software Engineering"
    ],
    "score": 19
   },
@@ -4801,6 +4532,30 @@
    "tags": [
     "Software Engineering"
    ],
+   "score": 19
+  },
+  {
+   "title": "DevOps / AgentOps Engineer, GTM Systems",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-23T18:20:40-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 19
+  },
+  {
+   "title": "Staff+ Software Engineer, Safeguards Evals",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-23T17:35:19-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
    "score": 19
   },
   {
@@ -4915,21 +4670,6 @@
    "score": 19
   },
   {
-   "title": "Software Engineer, Managed Agents",
-   "company": "Braintrust",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
-   "source": "Ashby · Braintrust",
-   "posted_at": "2026-12-22T00:34:55.752+00:00",
-   "salary": null,
-   "desc": "",
-   "tags": [
-    "Engineering",
-    "Engineering"
-   ],
-   "score": 19
-  },
-  {
    "title": "Engineering Manager, Runtime (Storage)",
    "company": "Baseten",
    "location": "San Francisco · Remote",
@@ -4960,24 +4700,24 @@
    "score": 19
   },
   {
-   "title": "Forward Deployed Engineer",
-   "company": "Anthropic",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
+   "title": "HN: Alternative Funding Group (AFG)",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50838670",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-10T14:28:05Z",
    "salary": null,
-   "desc": "",
+   "desc": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with gua",
    "tags": [],
    "score": 18
   },
   {
-   "title": "Forward Deployed  Engineer",
-   "company": "Anthropic",
-   "location": "Tokyo, Japan",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
+   "title": "Sr. Forward Deployed Engineer (Industries)",
+   "company": "Databricks",
+   "location": "United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-17T17:04:22-05:00",
    "salary": null,
    "desc": "",
    "tags": [],
@@ -5013,29 +4753,32 @@
    "score": 17
   },
   {
-   "title": "Staff AI Software Engineer",
-   "company": "Matchmatch",
-   "location": "Remote · Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+   "company": "epilot GmbH",
+   "location": "Remote job · Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T00:40:11+00:00",
+   "posted_at": "2026-12-26T06:51:58+00:00",
    "salary": null,
-   "desc": "Role We are looking for a software engineer to own the creation, design, and maintenance of agentic systems within the company. The role will require the candidate to apply the latest advancements in AI to build a fully agentic user experience on top of the company’s 3D visualization technologies and product catalog. Responsibilities Drive the overall architecture of the company's AI systems. Test and prototype the latest technologies being released within the AI space with an eye towards how they can be applied to our specific use case. Build an agent to search the internet for information ab",
+   "desc": "Are you ready to be a technology leader in the SaaS space? Join epilot! We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software, apply now! (Learn more about our understanding of being a product engineer here ) epilot is building a SaaS product to sell complex products online, focusing on solving ecommerce in the rapidly transforming energy market. Our mission: Make selling complex energy products as easy as selling a pair of shoes online. As Software Engineer at epil",
    "tags": [
-    "Software Development"
+    "Tech",
+    "Remote"
    ],
    "score": 17
   },
   {
-   "title": "HN: ALBERT",
-   "company": "",
-   "location": "see post",
-   "url": "https://news.ycombinator.com/item?id=50843259",
-   "source": "HN Who's Hiring",
-   "posted_at": "2026-12-10T19:45:43Z",
+   "title": "Cloud Infrastructure Capacity Manager (Agentic Search)",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:33+00:00",
    "salary": null,
-   "desc": "ALBERT | REMOTE, ALMOST ANYWHERE | New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer products | senior track up to ~$750k cash plus meaningful equity Consumer fintech, 20M+ users, profitable 4+ years, 3.6-year average tenure. People stay because the work is good and the people are sharp. We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you",
-   "tags": [],
+   "desc": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headq",
+   "tags": [
+    "Technology"
+   ],
    "score": 17
   },
   {
@@ -5111,80 +4854,6 @@
    "score": 17
   },
   {
-   "title": "Senior AI Platform Developer",
-   "company": "MaintainX",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/171017-senior-ai-platform-developer",
-   "source": "Jobicy",
-   "posted_at": "2026-12-24T02:56:22+00:00",
-   "salary": null,
-   "desc": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining…",
-   "tags": [
-    "Software Engineering"
-   ],
-   "score": 16
-  },
-  {
-   "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
-   "company": "Anthropic",
-   "location": "San Francisco, CA | New York City, NY",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 16
-  },
-  {
-   "title": "Applied AI Engineer, Commercial",
-   "company": "Anthropic",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 16
-  },
-  {
-   "title": "Applied AI Engineer, Enterprise",
-   "company": "Anthropic",
-   "location": "Paris, France",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 16
-  },
-  {
-   "title": "Applied AI Engineer, Public Sector",
-   "company": "Anthropic",
-   "location": "Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-10T15:06:58-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 16
-  },
-  {
-   "title": "Engineering Manager, Multi-Agent Systems",
-   "company": "Anthropic",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
-   "source": "Greenhouse · Anthropic",
-   "posted_at": "2026-12-23T20:27:11-05:00",
-   "salary": null,
-   "desc": "",
-   "tags": [],
-   "score": 16
-  },
-  {
    "title": "Manager, Solutions Engineering | NorBen | Remote",
    "company": "Grafana Labs",
    "location": "Sweden (Remote)",
@@ -5239,43 +4908,128 @@
    "score": 16
   },
   {
-   "title": "Lead Software Engineer",
-   "company": "nice",
+   "title": "Learning / Instructional Designer, AI Enablement",
+   "company": "Xdesign",
    "location": "",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-software-engineer-181093",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-25T06:55:17+00:00",
+   "posted_at": "2026-12-26T06:55:19+00:00",
    "salary": null,
-   "desc": "<div class=\"content-intro\"><p>At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.</p></div><p>At NICE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will",
+   "desc": "<p><strong>Working at CreateFuture</strong><strong><br></strong><strong><br></strong><a href=\"https://createfuture.com/\">CreateFuture</a> is a Version 1 company and <strong>AI-native consulting partner </strong>where people do work that matters and are supported to do it well. We work alongside organisations such as PayPal, adidas, NatWest, FanDuel and Money Saving Expert, building digital products and services that make a difference&nbsp; while always putting people first.</p> <p>We’re a team of creators. We write code, shape delivery, build go-to-market strategies, develop AI solutions and c",
    "tags": [
-    "VM",
-    "Public Safety"
+    "Design"
    ],
    "score": 15
   },
   {
-   "title": "Software Engineer",
-   "company": "nCino, Inc.",
+   "title": "Senior Sales Engineer - UK",
+   "company": "Samsara",
    "location": "",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-uk-176100",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T21:55:15+00:00",
+   "posted_at": "2026-12-26T00:55:28+00:00",
    "salary": null,
-   "desc": "<div class=\"content-intro\"><p><strong>Curious Minds. Bold Ideas. Extraordinary Impact</strong>.<br><br>We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together.</p></div><p></p> <p>As a Software Engineer at nCino, you'll help design, build and test the cloud-based software that banks and financial institutions rely on every day. You'll work in a collaborative engineering team, contributing to enhancements and new products that shape how our customers work.</p> <p>This role matters because the quali",
-   "tags": [],
+   "desc": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Repres",
+   "tags": [
+    "Sales Engineering"
+   ],
    "score": 15
   },
   {
-   "title": "Senior Sales Operations Specialist",
-   "company": "Finom",
+   "title": "Senior Sales Engineer - Enterprise UK&I",
+   "company": "Samsara",
    "location": "",
-   "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-sales-operations-specialist-242746",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-enterprise-uki-401214",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T06:55:20+00:00",
+   "posted_at": "2026-12-26T00:55:28+00:00",
    "salary": null,
-   "desc": "<div class=\"content-intro\"><div><strong>About Finom</strong><br><br>Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.</div> <div>&nbsp;</div> <div>We recently closed a <strong>€115 million Series C equity round</strong> (around $133 million), bringing our total funding to approximately $346 million. Th",
+   "desc": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Repres",
    "tags": [
-    "Sales Operations"
+    "Sales Engineering"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Senior DevOps Engineer",
+   "company": "nearform",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nearform/senior-devops-engineer-430011",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T00:55:22+00:00",
+   "salary": null,
+   "desc": "<p><strong>Senior DevOps </strong><strong>Engineer</strong><strong> (Perm, UK, Onsite in London)&nbsp;</strong></p> <p><em>This is a permanent full time opportunity for those based in the UK. This role will require 4 days per week onsite in London.&nbsp;</em></p> <p>&nbsp;</p> <p><strong>About Nearform<br></strong></p> <p>Nearform is an independent team of data &amp; AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these way",
+   "tags": [
+    "Software Development"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Enterprise Core Sales Engineer - France",
+   "company": "Samsara",
+   "location": "",
+   "url": "https://www.arbeitnow.fr/jobs/companies/samsara/enterprise-core-sales-engineer-france-386680",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T00:55:28+00:00",
+   "salary": null,
+   "desc": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Repres",
+   "tags": [
+    "Sales Engineering"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Senior Data Scientist",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<h2 data-pm-slice=\"1 1 []\">Senior Data Scientist</h2> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Data &amp; Analytics | <strong>Type:</strong> Permanent</p> <p><strong>Shape intelligent solutions. Lead with insight. Drive data innovation.</strong></p> <h3>The Role</h3> <p>We’re looking for a Senior Data Scientist to join Capco’s growing UK Data Practice. You’ll design and deliver innovative data science solutions across financial services, building intelligent systems that drive measurable commercial and customer outcomes.</p> <p>Working with multidisciplin",
+   "tags": [
+    "Data & Analytics"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Senior Data Architect",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-architect-478066",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<h2><strong>Senior Data Architect</strong></h2> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Data &amp; Analytics | <strong>Type:</strong> Permanent</p> <p><strong>Design Scalable Data Architectures. Drive Cloud Transformation. Shape the Future of Data &amp; AI.</strong></p> <h3><strong>The Role</strong></h3> <p>We're looking for an experienced Senior Data Architect to join Capco's Data &amp; Analytics practice, leading complex <em>data architecture</em> and cloud transformation initiatives for leading financial institutions. You'll combine deep technical exp",
+   "tags": [
+    "Data & Analytics"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Senior Backend Engineer - Java",
+   "company": "capco",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-backend-engineer-java-488609",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25T15:55:24+00:00",
+   "salary": null,
+   "desc": "<h1><strong>Senior Backend Engineer – Java</strong></h1> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p> <p><strong>Power the platforms behind modern finance. Shape cloud-native solutions with Java at their core.</strong></p> <h2><strong>The Role</strong></h2> <p>We’re looking for a Senior Backend Engineer (Java) to help design, build and evolve the technology platforms powering modern financial services.</p> <p>Working with Tier 1 financial institutions, you’ll engineer robust, scalable, cloud-",
+   "tags": [
+    "Tech & Engineering"
+   ],
+   "score": 15
+  },
+  {
+   "title": "Core Account Executive - DACH",
+   "company": "Samsara",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/samsara/core-account-executive-dach-399283",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T00:55:36+00:00",
+   "salary": null,
+   "desc": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Repres",
+   "tags": [
+    "EU Sales"
    ],
    "score": 15
   },
@@ -5294,45 +5048,55 @@
    "score": 15
   },
   {
-   "title": "Strategic Account Executive",
-   "company": "Twilio",
+   "title": "Senior Data Analytics Consultant",
+   "company": "capco",
    "location": "",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/twilio/strategic-account-executive-404833",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-analytics-consultant-337440",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T18:55:22+00:00",
+   "posted_at": "2026-12-25T15:55:24+00:00",
    "salary": null,
-   "desc": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-st",
+   "desc": "<h2><strong>Data Analytics – Senior Consultant</strong></h2> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Data &amp; Analytics | <strong>Type:</strong> Permanent</p> <p><strong>Unlock Insights. Empower Decisions. Drive Data Transformation Across Financial Services.</strong></p> <h3><strong>The Role</strong></h3> <p>We're looking for an experienced Senior <em>Data Analytics</em> Consultant to join Capco's Data &amp; Analytics practice, delivering high-impact analytics and data transformation programmes for leading financial institutions. You'll combine technic",
    "tags": [
-    "Sales"
+    "Data & Analytics"
    ],
    "score": 15
   },
   {
-   "title": "Talent Acquisition Partner",
-   "company": "Keyfactorinc",
+   "title": "Lead Data Analytics Consultant",
+   "company": "capco",
    "location": "",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/keyfactorinc/talent-acquisition-partner-253341",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/lead-data-analytics-consultant-472508",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T15:55:25+00:00",
+   "posted_at": "2026-12-25T15:55:24+00:00",
    "salary": null,
-   "desc": "<div class=\"content-intro\"><p><strong>About Keyfactor&nbsp;</strong></p> <p><span data-teams=\"true\">Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care deeply about the work and each other. We move fast, think big, and show up for one another every day. If you're looking for work that matters and a team",
+   "desc": "<h2><strong>Lead Data Analytics Consultant – Principal Consultant</strong></h2> <p><strong>Location:</strong> London (Hybrid) | <strong>Practice Area:</strong> Data &amp; Analytics | <strong>Type:</strong> Permanent</p> <p><strong>Lead Data Transformation. Inspire Innovation. Deliver Measurable Business Impact.</strong></p> <h3><strong>The Role</strong></h3> <p>We're looking for an experienced Principal Consultant to join Capco's Data &amp; Analytics practice, leading complex data transformation and analytics programmes for leading financial institutions. You'll combine technical expertise, st",
    "tags": [
-    "Human Resources"
+    "Data & Analytics"
    ],
    "score": 15
   },
   {
-   "title": "SMB Sales Account Executive II",
-   "company": "gympass",
-   "location": "",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gympass/smb-sales-account-executive-ii-61797",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-23T18:55:26+00:00",
+   "title": "Forward Deployed Engineer",
+   "company": "Anthropic",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
    "salary": null,
-   "desc": "<p><strong>Your wellbeing, our mission. Join a company shaping a healthier world.</strong></p> <p><strong>GET TO KNOW US</strong></p> <p>At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company.We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, colla",
-   "tags": [
-    "Client Sales"
-   ],
+   "desc": "",
+   "tags": [],
+   "score": 15
+  },
+  {
+   "title": "Forward Deployed  Engineer",
+   "company": "Anthropic",
+   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
    "score": 15
   },
   {
@@ -5444,6 +5208,21 @@
    "score": 15
   },
   {
+   "title": "Software Engineer, Managed Agents",
+   "company": "Braintrust",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+   "source": "Ashby · Braintrust",
+   "posted_at": "2026-12-22T00:34:55.752+00:00",
+   "salary": null,
+   "desc": "",
+   "tags": [
+    "Engineering",
+    "Engineering"
+   ],
+   "score": 15
+  },
+  {
    "title": "Software Engineer, Agent (Swedish speaking)",
    "company": "Sierra",
    "location": "Stockholm",
@@ -5489,30 +5268,16 @@
    "score": 15
   },
   {
-   "title": "Senior Solutions Engineer (m/f/x)",
-   "company": "Eye Security",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-solutions-engineer-berlin-82676",
+   "title": "Senior Staff Engineer - Agentic",
+   "company": "tem",
+   "location": "United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tem/senior-staff-engineer-agentic-united-kingdom-117771",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-24T09:40:14+00:00",
+   "posted_at": "2026-12-25T18:40:12+00:00",
    "salary": null,
-   "desc": "Your role at Eye You will partner with AEs to understand customer needs, shape deal strategy, and share responsibility for outcomes. You will lead discovery, presentations, and demos, tailoring messaging while positioning a standardized offering. You will assess technical fit early, identifying risks and challenging weak opportunities. You will provide an independent view on deal health and closing probability during forecasts. You will advise customers on their security landscape with clear, practical recommendations. You will handle RFP/RFI responses aligned with customer needs and internal ",
+   "desc": "📈 Who We Are: We are rebuilding the energy transaction, making it transparent and fair. We're rebuilding how energy is bought and sold. That means cutting out middlemen, connecting businesses directly with renewable generators, and ensuring every transaction is traceable and transparent . We're a 180+ person team - operators, data scientists, engineers, customer champions and energy experts - backed by top-tier investors including Lightspeed Venture Partners, Hitachi Ventures, Allianz, AlbionVC and Atomico. We closed a $75M Series B round in early 2026, taking our total funding to $94M, and we",
    "tags": [
-    "Business"
-   ],
-   "score": 14
-  },
-  {
-   "title": "Senior Solutions Engineer - DACH",
-   "company": "Amplitude",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/171220-senior-solutions-engineer-dach-2",
-   "source": "Jobicy",
-   "posted_at": "2026-12-24T16:10:47+00:00",
-   "salary": null,
-   "desc": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-class…",
-   "tags": [
-    "Sales"
+    "Engineering"
    ],
    "score": 14
   },
@@ -5525,6 +5290,18 @@
    "posted_at": "2026-12-15T01:12:46Z",
    "salary": null,
    "desc": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Looking for 4+ years building production backends. Deep PostgreSQL: Row Level Security, policies, functions, query performance. Real Supabase work: Auth, Edge Functions, Storage. Stripe (payments, refunds, payouts) is a plus. You'd own the whole backend end to end, using AI tools to move fast. Apply to hiring@instasupply.ca with:",
+   "tags": [],
+   "score": 14
+  },
+  {
+   "title": "HN: ALBERT",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50843259",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-10T19:45:43Z",
+   "salary": null,
+   "desc": "ALBERT | REMOTE, ALMOST ANYWHERE | New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer products | senior track up to ~$750k cash plus meaningful equity Consumer fintech, 20M+ users, profitable 4+ years, 3.6-year average tenure. People stay because the work is good and the people are sharp. We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you",
    "tags": [],
    "score": 14
   },
@@ -5553,6 +5330,205 @@
    "score": 14
   },
   {
+   "title": "Specialist Solutions Architect - AWS Infrastructure & AI Platform",
+   "company": "Databricks",
+   "location": "United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-22T19:20:53-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 14
+  },
+  {
+   "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Applied AI Engineer, Commercial",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Applied AI Engineer, Enterprise",
+   "company": "Anthropic",
+   "location": "Paris, France",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Applied AI Engineer, Public Sector",
+   "company": "Anthropic",
+   "location": "Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Applied AI Engineer",
+   "company": "Databricks",
+   "location": "Belgrade, Serbia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002",
+   "source": "Greenhouse · Databricks",
+   "posted_at": "2026-12-04T04:21:30-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Applied AI Engineer",
+   "company": "Scale AI",
+   "location": "Kuwait City, Kuwait",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751059005",
+   "source": "Greenhouse · Scale AI",
+   "posted_at": "2026-11-18T19:40:55-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "Senior Applied AI Engineer",
+   "company": "Scale AI",
+   "location": "Kuwait City, Kuwait",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+   "source": "Greenhouse · Scale AI",
+   "posted_at": "2026-11-18T19:40:55-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 13
+  },
+  {
+   "title": "AI Engineer - Cybersecurity",
+   "company": "Cohere",
+   "location": "Prague",
+   "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0",
+   "source": "Ashby · Cohere",
+   "posted_at": "2026-11-27T17:07:44.842+00:00",
+   "salary": null,
+   "desc": "",
+   "tags": [
+    "Modeling",
+    "Sovereign AI "
+   ],
+   "score": 13
+  },
+  {
+   "title": "Experienced Data Engineer",
+   "company": "Backmarket",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26T00:40:16+00:00",
+   "salary": null,
+   "desc": "Hi, we’re Back Market. We’re here to help make tech reliable, affordable, and better than new . We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new. Yep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back Market, our positive impact on the planet grows. From our Customer Care representatives to our software engineer, every individual at Back Market cuts the planet — and consumers — a ",
+   "tags": [
+    "BUREAU OF TECHNOLOGY"
+   ],
+   "score": 12
+  },
+  {
+   "title": "Senior Data Engineer",
+   "company": "Socure",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171353-senior-data-engineer-16",
+   "source": "Jobicy",
+   "posted_at": "2026-12-25T02:11:21+00:00",
+   "salary": null,
+   "desc": "Why Socure? Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users. We hire people who want high ownership and…",
+   "tags": [
+    "Data Science & Analytics"
+   ],
+   "score": 12
+  },
+  {
+   "title": "HN: June (by BridgeMaker)",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50906475",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-15T15:56:26Z",
+   "salary": null,
+   "desc": "June (by BridgeMaker) | Tech Lead – Marketplace (Spryker/PHP) & Tech Lead – ERP (TypeScript/React/AWS Lambda) | Berlin Mitte | HYBRID (3 days/week in office) | Full-time | €90k–110k + VSOP We're building June, the digital infrastructure for European horticulture. Growers, wholesalers, B2B buyers and marketers in the plant industry still run on phone calls, spreadsheets and fax. We're replacing that with two products: a B2B marketplace where they trade, and an ERP that helps nurseries manage inventory, orders and fulfillment. June is being spun out of a leading industry partner together with Br",
+   "tags": [],
+   "score": 12
+  },
+  {
+   "title": "HN: SpendAi",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50899456",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-15T00:46:45Z",
+   "salary": null,
+   "desc": "SpendAi | Customer Success Lead | Seattle, WA | ONSITE | Full-time | $110k–$200k SpendAi is a procurement intelligence startup. We use AI to turn messy, fragmented procurement data (ERP exports, AP ledgers, PO and p-card data) into something people and AI agents can actually act on. Our customers are private equity sponsors, their portfolio companies, and procurement teams. We're hiring our first Customer Success Lead. This isn't a ticket-queue job. The work is very business-heavy and very data-heavy: - Take a new customer from raw ERP/AP data to first insights, including reconciling to the co",
+   "tags": [],
+   "score": 11
+  },
+  {
+   "title": "HN: SEEKING WORK",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50828528",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-09T20:43:57Z",
+   "salary": null,
+   "desc": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Python, Data & Web Engineering: Production Python, ETL/scraping, statistical & time-series/changepoint modeling, TypeScript/React/Next.js, Fastify/REST APIs, Turso/SQL, Stripe, GitHub Actions CI/CD. Built & shipped naturespen.com (15 deterministic DACH localization/compliance checkers + open-source npm CLIs & GitHub Actions) and flipeye.de (DACH resale pricing/comps intelligence platform with live eBay API & vision pipelines). - Localization, MTPE & DACH QA (DE",
+   "tags": [],
+   "score": 11
+  },
+  {
+   "title": "HN: Vasona / HiringCafe",
+   "company": "",
+   "location": "see post",
+   "url": "https://news.ycombinator.com/item?id=50821599",
+   "source": "HN Who's Hiring",
+   "posted_at": "2026-12-09T12:06:11Z",
+   "salary": null,
+   "desc": "Vasona / HiringCafe | San Francisco Bay Area, CA | Full-Stack Engineer | In-person | Full-time | $150K - $300K Vasona.co is a Stanford AI Lab spinout. Our mission is to help every person on earth achieve upward economic mobility. We are building a large-scale, real-time map of the entire labor market, spanning 100s of millions of people and 10s of millions of opportunities. This powers our consumer product, HiringCafe, currently serving 2.5 million monthly active users. We just raised a $7M seed round led by Spark Capital (first investor at Anthropic). We're looking somebody with exceptional p",
+   "tags": [],
+   "score": 11
+  },
+  {
+   "title": "Engineering Manager, Multi-Agent Systems",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-23T20:27:11-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 11
+  },
+  {
    "title": "Staff Research Engineer, Multi-Agent Scaling",
    "company": "Anthropic",
    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -5562,7 +5538,7 @@
    "salary": null,
    "desc": "",
    "tags": [],
-   "score": 14
+   "score": 11
   },
   {
    "title": "Staff+ Research Scientist, Multi-Agent",
@@ -5574,7 +5550,19 @@
    "salary": null,
    "desc": "",
    "tags": [],
-   "score": 14
+   "score": 11
+  },
+  {
+   "title": "Staff+ Software Engineer, Multi-Agent Systems",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+   "source": "Greenhouse · Anthropic",
+   "posted_at": "2026-12-10T15:06:58-05:00",
+   "salary": null,
+   "desc": "",
+   "tags": [],
+   "score": 11
   }
  ]
 }
