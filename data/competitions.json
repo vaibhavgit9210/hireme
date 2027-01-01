@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-31T09:46:58.499424+00:00",
- "count": 32,
+ "fetched_at": "2027-01-01T10:05:48.662047+00:00",
+ "count": 31,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,7 +31,7 @@
    "prize": "$ 66,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 2431,
+   "participants": 2465,
    "location": "Online",
    "prize_value": 66000
   },
@@ -42,7 +42,7 @@
    "prize": "$ 50,000",
    "deadline": "Mar 11, 2027",
    "domain": "Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
-   "participants": 3435,
+   "participants": 3566,
    "location": "Online",
    "prize_value": 50000
   },
@@ -86,7 +86,7 @@
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 10002,
+   "participants": 10210,
    "location": "Online",
    "prize_value": 30000
   },
@@ -97,20 +97,9 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 7205,
+   "participants": 7334,
    "location": "Online",
    "prize_value": 25000
-  },
-  {
-   "title": "Zyrelyx Global AI Hackathon",
-   "platform": "Devpost",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "prize": "$ 14,375",
-   "deadline": "Dec 31, 2026",
-   "domain": "Machine Learning/AI, Open Ended, Web",
-   "participants": 1881,
-   "location": "Online",
-   "prize_value": 14375
   },
   {
    "title": "Open Agentic Web Challenge",
@@ -119,7 +108,18 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 11112,
+   "participants": 11361,
+   "location": "Online",
+   "prize_value": 10000
+  },
+  {
+   "title": "MACHINE AGE",
+   "platform": "Devpost",
+   "url": "https://machineage.devpost.com/",
+   "prize": "$ 10,000",
+   "deadline": "Mar 31, 2027",
+   "domain": "Machine Learning/AI",
+   "participants": 617,
    "location": "Online",
    "prize_value": 10000
   },
@@ -130,7 +130,7 @@
    "prize": "$ 5,000",
    "deadline": "Jan 21, 2027",
    "domain": "AR/VR, Beginner Friendly, Machine Learning/AI",
-   "participants": 983,
+   "participants": 1001,
    "location": "Online",
    "prize_value": 5000
   },
@@ -152,9 +152,20 @@
    "prize": "$ 2,500",
    "deadline": "Jan 25, 2027",
    "domain": "AR/VR, Machine Learning/AI, Design",
-   "participants": 750,
+   "participants": 784,
    "location": "Online",
    "prize_value": 2500
+  },
+  {
+   "title": "Vibe Coding Hackathon 2027",
+   "platform": "Unstop",
+   "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
+   "prize": "₹100,000",
+   "deadline": "2027-01-09",
+   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "participants": 391,
+   "location": "India",
+   "prize_value": 1176
   },
   {
    "title": "Build with AI Hackahton",
@@ -163,7 +174,7 @@
    "prize": "₹100,000",
    "deadline": "2027-01-03",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 514,
+   "participants": 707,
    "location": "India",
    "prize_value": 1176
   },
@@ -185,7 +196,7 @@
    "prize": "₹50,000",
    "deadline": "2027-01-20",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 3,
+   "participants": 20,
    "location": "India",
    "prize_value": 588
   },
@@ -196,20 +207,9 @@
    "prize": "₹40,000",
    "deadline": "2027-01-20",
    "domain": "Engineering Students, Postgraduate, Undergraduate",
-   "participants": 0,
+   "participants": 25,
    "location": "India",
    "prize_value": 470
-  },
-  {
-   "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
-   "prize": "₹30,000",
-   "deadline": "2027-01-20",
-   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 8,
-   "location": "India",
-   "prize_value": 352
   },
   {
    "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
@@ -218,20 +218,9 @@
    "prize": "₹25,000",
    "deadline": "2027-01-15",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 11,
+   "participants": 17,
    "location": "India",
    "prize_value": 294
-  },
-  {
-   "title": "evensonarisnord",
-   "platform": "Devpost",
-   "url": "https://evensonarisnord.devpost.com/",
-   "prize": "$ 150",
-   "deadline": "Dec 31, 2026",
-   "domain": "Communication, Databases",
-   "participants": 222,
-   "location": "Online",
-   "prize_value": 150
   },
   {
    "title": "HACKRISE'26 ",
@@ -240,7 +229,7 @@
    "prize": "₹ 1,000",
    "deadline": "Jan 31, 2027",
    "domain": "DevOps, Machine Learning/AI, Web",
-   "participants": 201,
+   "participants": 213,
    "location": "Online",
    "prize_value": 11
   },
@@ -251,7 +240,7 @@
    "prize": "₹150",
    "deadline": "2027-01-13",
    "domain": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate",
-   "participants": 37,
+   "participants": 39,
    "location": "India",
    "prize_value": 1
   },
@@ -262,7 +251,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1421,
+   "participants": 1438,
    "location": "Online",
    "prize_value": 0
   },
@@ -273,7 +262,7 @@
    "prize": "$ 0",
    "deadline": "Feb 15, 2027",
    "domain": "Databases, Web, Beginner Friendly",
-   "participants": 764,
+   "participants": 782,
    "location": "Online",
    "prize_value": 0
   },
@@ -284,7 +273,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 606,
+   "participants": 615,
    "location": "Online",
    "prize_value": 0
   },
@@ -295,7 +284,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 298,
+   "participants": 353,
    "location": "Online",
    "prize_value": 0
   },
@@ -306,7 +295,7 @@
    "prize": "$ 0",
    "deadline": "Jan 06, 2027",
    "domain": "Education, Health, Beginner Friendly",
-   "participants": 258,
+   "participants": 275,
    "location": "Online",
    "prize_value": 0
   },
@@ -317,18 +306,18 @@
    "prize": "$ 0",
    "deadline": "Jan 10, 2027",
    "domain": "Beginner Friendly, Fintech, Machine Learning/AI",
-   "participants": 247,
+   "participants": 268,
    "location": "Online",
    "prize_value": 0
   },
   {
-   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+   "title": "AGENTRA 2K26",
    "platform": "Devpost",
-   "url": "https://305codefestdec2026.devpost.com/",
+   "url": "https://agentra-2k26.devpost.com/",
    "prize": "$ 0",
-   "deadline": "Dec 31, 2026",
-   "domain": "Beginner Friendly, Cybersecurity, Education",
-   "participants": 151,
+   "deadline": "Feb 12, 2027",
+   "domain": "Machine Learning/AI, Open Ended, Productivity",
+   "participants": 150,
    "location": "Online",
    "prize_value": 0
   },
@@ -337,7 +326,7 @@
    "platform": "HackerEarth",
    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
    "prize": "see page",
-   "deadline": "Dec 31, 2026",
+   "deadline": "Jan 24, 2027",
    "domain": "Monthly Challenges",
    "participants": null,
    "location": "Online",
