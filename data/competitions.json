@@ -1,6 +1,6 @@
 {
- "fetched_at": "2027-01-01T10:05:48.662047+00:00",
- "count": 31,
+ "fetched_at": "2027-01-02T09:30:43.505760+00:00",
+ "count": 33,
  "competitions": [
   {
    "title": "ARC Prize 2026 — ARC-AGI-2 (code competition)",
@@ -31,7 +31,7 @@
    "prize": "$ 66,000",
    "deadline": "Feb 01, 2027",
    "domain": "AR/VR, Machine Learning/AI, Web",
-   "participants": 2465,
+   "participants": 2527,
    "location": "Online",
    "prize_value": 66000
   },
@@ -42,7 +42,7 @@
    "prize": "$ 50,000",
    "deadline": "Mar 11, 2027",
    "domain": "Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
-   "participants": 3566,
+   "participants": 3811,
    "location": "Online",
    "prize_value": 50000
   },
@@ -64,7 +64,7 @@
    "prize": "$ 40,000",
    "deadline": "Jan 20, 2027",
    "domain": "Machine Learning/AI, Enterprise, Productivity",
-   "participants": 260,
+   "participants": 262,
    "location": "Online",
    "prize_value": 40000
   },
@@ -86,7 +86,7 @@
    "prize": "$ 30,000",
    "deadline": "Jan 25, 2027",
    "domain": "Machine Learning/AI, Communication, Voice skills",
-   "participants": 10210,
+   "participants": 10503,
    "location": "Online",
    "prize_value": 30000
   },
@@ -97,7 +97,7 @@
    "prize": "$ 25,000",
    "deadline": "Jan 12, 2027",
    "domain": "Databases, Gaming, Machine Learning/AI",
-   "participants": 7334,
+   "participants": 7472,
    "location": "Online",
    "prize_value": 25000
   },
@@ -108,7 +108,7 @@
    "prize": "$ 10,000",
    "deadline": "Jan 11, 2027",
    "domain": "Machine Learning/AI, Web, Social Good",
-   "participants": 11361,
+   "participants": 11654,
    "location": "Online",
    "prize_value": 10000
   },
@@ -119,7 +119,7 @@
    "prize": "$ 10,000",
    "deadline": "Mar 31, 2027",
    "domain": "Machine Learning/AI",
-   "participants": 617,
+   "participants": 683,
    "location": "Online",
    "prize_value": 10000
   },
@@ -130,7 +130,7 @@
    "prize": "$ 5,000",
    "deadline": "Jan 21, 2027",
    "domain": "AR/VR, Beginner Friendly, Machine Learning/AI",
-   "participants": 1001,
+   "participants": 1038,
    "location": "Online",
    "prize_value": 5000
   },
@@ -146,13 +146,35 @@
    "prize_value": 5000
   },
   {
+   "title": "PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool",
+   "platform": "Unstop",
+   "url": "https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958",
+   "prize": "₹300,000",
+   "deadline": "2027-01-25",
+   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "participants": 0,
+   "location": "India",
+   "prize_value": 3529
+  },
+  {
+   "title": "Navonmesh 2027 National Level 24 Hours Hackathon",
+   "platform": "Unstop",
+   "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+   "prize": "₹300,000",
+   "deadline": "2027-01-23",
+   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "participants": 18,
+   "location": "India",
+   "prize_value": 3529
+  },
+  {
    "title": "Learn AR with SPECS",
    "platform": "Devpost",
    "url": "https://learn-specs.devpost.com/",
    "prize": "$ 2,500",
    "deadline": "Jan 25, 2027",
    "domain": "AR/VR, Machine Learning/AI, Design",
-   "participants": 784,
+   "participants": 824,
    "location": "Online",
    "prize_value": 2500
   },
@@ -163,27 +185,27 @@
    "prize": "₹100,000",
    "deadline": "2027-01-09",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 391,
+   "participants": 671,
    "location": "India",
    "prize_value": 1176
   },
   {
-   "title": "Build with AI Hackahton",
-   "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
-   "prize": "₹100,000",
-   "deadline": "2027-01-03",
-   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 707,
-   "location": "India",
-   "prize_value": 1176
+   "title": "Interloop AI Hackathon",
+   "platform": "Devpost",
+   "url": "https://interloop-ai-hackathon.devpost.com/",
+   "prize": "₹ 65,000",
+   "deadline": "Jan 07, 2027",
+   "domain": "Cybersecurity, E-commerce/Retail, Machine Learning/AI",
+   "participants": 168,
+   "location": "Gurugram, Delhi NCR (Exact Venue TBA)",
+   "prize_value": 764
   },
   {
    "title": "DRONICS - Drone Hackathon",
    "platform": "Unstop",
    "url": "https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319",
    "prize": "₹52,500",
-   "deadline": "2027-01-25",
+   "deadline": "2027-02-21",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
    "participants": 10,
    "location": "India",
@@ -196,7 +218,7 @@
    "prize": "₹50,000",
    "deadline": "2027-01-20",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 20,
+   "participants": 32,
    "location": "India",
    "prize_value": 588
   },
@@ -207,7 +229,7 @@
    "prize": "₹40,000",
    "deadline": "2027-01-20",
    "domain": "Engineering Students, Postgraduate, Undergraduate",
-   "participants": 25,
+   "participants": 43,
    "location": "India",
    "prize_value": 470
   },
@@ -218,7 +240,7 @@
    "prize": "₹25,000",
    "deadline": "2027-01-15",
    "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "participants": 17,
+   "participants": 24,
    "location": "India",
    "prize_value": 294
   },
@@ -229,20 +251,20 @@
    "prize": "₹ 1,000",
    "deadline": "Jan 31, 2027",
    "domain": "DevOps, Machine Learning/AI, Web",
-   "participants": 213,
+   "participants": 219,
    "location": "Online",
    "prize_value": 11
   },
   {
-   "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+   "title": "PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Challenge",
    "platform": "Unstop",
-   "url": "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661",
-   "prize": "₹150",
-   "deadline": "2027-01-13",
-   "domain": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate",
-   "participants": 39,
+   "url": "https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706",
+   "prize": "₹1,000",
+   "deadline": "2027-01-10",
+   "domain": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "participants": 2,
    "location": "India",
-   "prize_value": 1
+   "prize_value": 11
   },
   {
    "title": "Code for Humanity",
@@ -251,7 +273,7 @@
    "prize": "$ 0",
    "deadline": "Jan 15, 2027",
    "domain": "Education, Machine Learning/AI, Web",
-   "participants": 1438,
+   "participants": 1453,
    "location": "Online",
    "prize_value": 0
   },
@@ -262,7 +284,7 @@
    "prize": "$ 0",
    "deadline": "Feb 15, 2027",
    "domain": "Databases, Web, Beginner Friendly",
-   "participants": 782,
+   "participants": 797,
    "location": "Online",
    "prize_value": 0
   },
@@ -273,7 +295,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "DevOps, Machine Learning/AI, Robotic Process Automation",
-   "participants": 615,
+   "participants": 621,
    "location": "Online",
    "prize_value": 0
   },
@@ -284,7 +306,7 @@
    "prize": "$ 0",
    "deadline": "Jan 14, 2027",
    "domain": "Beginner Friendly, Machine Learning/AI, Open Ended",
-   "participants": 353,
+   "participants": 383,
    "location": "Online",
    "prize_value": 0
   },
@@ -295,7 +317,7 @@
    "prize": "$ 0",
    "deadline": "Jan 06, 2027",
    "domain": "Education, Health, Beginner Friendly",
-   "participants": 275,
+   "participants": 283,
    "location": "Online",
    "prize_value": 0
   },
@@ -306,7 +328,7 @@
    "prize": "$ 0",
    "deadline": "Jan 10, 2027",
    "domain": "Beginner Friendly, Fintech, Machine Learning/AI",
-   "participants": 268,
+   "participants": 281,
    "location": "Online",
    "prize_value": 0
   },
@@ -317,7 +339,7 @@
    "prize": "$ 0",
    "deadline": "Feb 12, 2027",
    "domain": "Machine Learning/AI, Open Ended, Productivity",
-   "participants": 150,
+   "participants": 153,
    "location": "Online",
    "prize_value": 0
   },
